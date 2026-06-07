@@ -344,5 +344,55 @@ main{min-height:100vh;padding-top:64px}
   .dash-tiles,.live-tiles{grid-template-columns:repeat(2,1fr)}
   .sim-results{grid-template-columns:1fr}.predict-grid{grid-template-columns:1fr}
   .vs{grid-template-columns:1fr}.vs-mid{flex-direction:row;justify-content:center}
+  .groups-layout {flex-direction:column}
+  .groups-layout .groups-tables, .groups-layout .thirds-card {width:100%;flex:none}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---- Playoff Bracket Additions ---- */
+.groups-layout {
+  display: flex;
+  gap: var(--s3);
+  align-items: flex-start;
+  margin-bottom: var(--s5);
+  flex-wrap: wrap;
+}
+.groups-layout .groups-tables {
+  flex: 3;
+  margin-bottom: 0;
+  min-width: 300px;
+}
+.groups-layout .thirds-card {
+  flex: 1.2;
+  min-width: 320px;
+  padding: var(--s3);
+}
+.thirds-tbl th, .thirds-tbl td {
+  padding: 8px 10px;
+}
+.qualified-row {
+  border-left: 3px solid var(--grass);
+}
+.eliminated-row {
+  opacity: 0.55;
+  border-left: 3px solid var(--card-red);
+}
+.sc-val {
+  font-family: var(--mono);
+  font-weight: 700;
+  margin-left: auto;
+  margin-right: var(--s1);
+  color: var(--chalk);
+}
+.brow.win .sc-val {
+  color: var(--grass);
+}
+.dcr-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--flood);
+  text-align: center;
+  padding: 4px var(--s1);
+  background: rgba(255, 206, 77, 0.08);
+  border-top: 1px dashed var(--line);
+}

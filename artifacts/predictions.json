@@ -6,11 +6,11 @@
     "away": "Messico",
     "home_en": "South Korea",
     "away_en": "Mexico",
-    "prob_home": 0.2522859517898749,
-    "prob_draw": 0.3171755381660658,
-    "prob_away": 0.43053851004405935,
+    "prob_home": 0.258129020233501,
+    "prob_draw": 0.2886401160249988,
+    "prob_away": 0.4532308637415002,
     "likely": [
-      1,
+      0,
       1
     ],
     "neutral": true
@@ -22,9 +22,9 @@
     "away": "Sudafrica",
     "home_en": "Czech Republic",
     "away_en": "South Africa",
-    "prob_home": 0.5014482933422836,
-    "prob_draw": 0.2711405407694017,
-    "prob_away": 0.2274111658883147,
+    "prob_home": 0.4831845141713097,
+    "prob_draw": 0.2783028444854298,
+    "prob_away": 0.23851264134326047,
     "likely": [
       1,
       0
@@ -38,9 +38,9 @@
     "away": "Repubblica Ceca",
     "home_en": "South Korea",
     "away_en": "Czech Republic",
-    "prob_home": 0.38680731730498485,
-    "prob_draw": 0.2974499586333517,
-    "prob_away": 0.3157427240616633,
+    "prob_home": 0.35758304707238064,
+    "prob_draw": 0.30572078469444564,
+    "prob_away": 0.3366961682331736,
     "likely": [
       1,
       1
@@ -54,9 +54,9 @@
     "away": "Sudafrica",
     "home_en": "Mexico",
     "away_en": "South Africa",
-    "prob_home": 0.6975129750489201,
-    "prob_draw": 0.1972395140684655,
-    "prob_away": 0.10524751088261426,
+    "prob_home": 0.6971318970151802,
+    "prob_draw": 0.2020747471106302,
+    "prob_away": 0.10079335587418956,
     "likely": [
       1,
       0
@@ -70,9 +70,9 @@
     "away": "Sudafrica",
     "home_en": "South Korea",
     "away_en": "South Africa",
-    "prob_home": 0.5393311165983382,
-    "prob_draw": 0.26750017463070086,
-    "prob_away": 0.19316870877096082,
+    "prob_home": 0.5043382844500884,
+    "prob_draw": 0.2856387575236987,
+    "prob_away": 0.21002295802621282,
     "likely": [
       1,
       0
@@ -86,9 +86,9 @@
     "away": "Repubblica Ceca",
     "home_en": "Mexico",
     "away_en": "Czech Republic",
-    "prob_home": 0.5650073095818289,
-    "prob_draw": 0.25675364520459043,
-    "prob_away": 0.1782390452135807,
+    "prob_home": 0.5297457194581252,
+    "prob_draw": 0.2940866160527791,
+    "prob_away": 0.17616766448909574,
     "likely": [
       1,
       1
@@ -102,9 +102,9 @@
     "away": "Canada",
     "home_en": "Bosnia and Herzegovina",
     "away_en": "Canada",
-    "prob_home": 0.18136630133319656,
-    "prob_draw": 0.2834279385409322,
-    "prob_away": 0.5352057601258712,
+    "prob_home": 0.18335365985599733,
+    "prob_draw": 0.2870910238916878,
+    "prob_away": 0.5295553162523149,
     "likely": [
       0,
       1
@@ -118,9 +118,9 @@
     "away": "Svizzera",
     "home_en": "Qatar",
     "away_en": "Switzerland",
-    "prob_home": 0.06696593833955454,
-    "prob_draw": 0.14975497602859708,
-    "prob_away": 0.7832790856318483,
+    "prob_home": 0.06838388749486425,
+    "prob_draw": 0.1390722357904356,
+    "prob_away": 0.7925438767147002,
     "likely": [
       0,
       2
@@ -134,9 +134,9 @@
     "away": "Qatar",
     "home_en": "Bosnia and Herzegovina",
     "away_en": "Qatar",
-    "prob_home": 0.438675580935046,
-    "prob_draw": 0.29276715030650735,
-    "prob_away": 0.2685572687584467,
+    "prob_home": 0.44742191115570973,
+    "prob_draw": 0.28677895812393445,
+    "prob_away": 0.2657991307203558,
     "likely": [
       1,
       1
@@ -150,9 +150,9 @@
     "away": "Svizzera",
     "home_en": "Canada",
     "away_en": "Switzerland",
-    "prob_home": 0.34593545272015747,
-    "prob_draw": 0.2609021722923981,
-    "prob_away": 0.39316237498744455,
+    "prob_home": 0.3060134393527991,
+    "prob_draw": 0.2866898995830274,
+    "prob_away": 0.4072966610641735,
     "likely": [
       1,
       1
@@ -166,9 +166,9 @@
     "away": "Svizzera",
     "home_en": "Bosnia and Herzegovina",
     "away_en": "Switzerland",
-    "prob_home": 0.1280173667138587,
-    "prob_draw": 0.22017809755167117,
-    "prob_away": 0.6518045357344703,
+    "prob_home": 0.1336248646182815,
+    "prob_draw": 0.23301511917447867,
+    "prob_away": 0.6333600162072399,
     "likely": [
       0,
       1
@@ -182,9 +182,9 @@
     "away": "Qatar",
     "home_en": "Canada",
     "away_en": "Qatar",
-    "prob_home": 0.7764953035904301,
-    "prob_draw": 0.14842036180249626,
-    "prob_away": 0.07508433460707359,
+    "prob_home": 0.7866857585240986,
+    "prob_draw": 0.14555675213182415,
+    "prob_away": 0.06775748934407731,
     "likely": [
       2,
       0
@@ -198,9 +198,9 @@
     "away": "Haiti",
     "home_en": "Brazil",
     "away_en": "Haiti",
-    "prob_home": 0.8020419585570261,
-    "prob_draw": 0.1296492698546579,
-    "prob_away": 0.06830877158831605,
+    "prob_home": 0.8627911429343419,
+    "prob_draw": 0.09393445085695909,
+    "prob_away": 0.043274406208698976,
     "likely": [
       3,
       0
@@ -214,9 +214,9 @@
     "away": "Scozia",
     "home_en": "Morocco",
     "away_en": "Scotland",
-    "prob_home": 0.5198256089789212,
-    "prob_draw": 0.28152942776815826,
-    "prob_away": 0.19864496325292072,
+    "prob_home": 0.4912529233779196,
+    "prob_draw": 0.3170813907398085,
+    "prob_away": 0.1916656858822719,
     "likely": [
       1,
       0
@@ -230,9 +230,9 @@
     "away": "Marocco",
     "home_en": "Brazil",
     "away_en": "Morocco",
-    "prob_home": 0.4162970022660178,
-    "prob_draw": 0.316609415661792,
-    "prob_away": 0.2670935820721903,
+    "prob_home": 0.39543540371310804,
+    "prob_draw": 0.318264765982466,
+    "prob_away": 0.2862998303044259,
     "likely": [
       0,
       0
@@ -246,9 +246,9 @@
     "away": "Scozia",
     "home_en": "Haiti",
     "away_en": "Scotland",
-    "prob_home": 0.18305453979648367,
-    "prob_draw": 0.215872455417455,
-    "prob_away": 0.6010730047860613,
+    "prob_home": 0.14409918054523407,
+    "prob_draw": 0.21391915811385145,
+    "prob_away": 0.6419816613409144,
     "likely": [
       0,
       2
@@ -262,9 +262,9 @@
     "away": "Scozia",
     "home_en": "Brazil",
     "away_en": "Scotland",
-    "prob_home": 0.6843574261270449,
-    "prob_draw": 0.17965852503322804,
-    "prob_away": 0.135984048839727,
+    "prob_home": 0.666230376455478,
+    "prob_draw": 0.18062455566795507,
+    "prob_away": 0.15314506787656698,
     "likely": [
       2,
       0
@@ -278,9 +278,9 @@
     "away": "Marocco",
     "home_en": "Haiti",
     "away_en": "Morocco",
-    "prob_home": 0.10383676575262517,
-    "prob_draw": 0.20251027302875096,
-    "prob_away": 0.6936529612186237,
+    "prob_home": 0.08642752925923261,
+    "prob_draw": 0.22027444495592588,
+    "prob_away": 0.6932980257848416,
     "likely": [
       0,
       2
@@ -294,9 +294,9 @@
     "away": "Paraguay",
     "home_en": "Australia",
     "away_en": "Paraguay",
-    "prob_home": 0.33452093438896974,
-    "prob_draw": 0.30509335688688466,
-    "prob_away": 0.36038570872414566,
+    "prob_home": 0.3405253086282635,
+    "prob_draw": 0.3002957149873428,
+    "prob_away": 0.3591789763843936,
     "likely": [
       0,
       1
@@ -310,12 +310,12 @@
     "away": "Turchia",
     "home_en": "United States",
     "away_en": "Turkey",
-    "prob_home": 0.3547504142074831,
-    "prob_draw": 0.2439794421765239,
-    "prob_away": 0.40127014361599295,
+    "prob_home": 0.32200764739796345,
+    "prob_draw": 0.20511134676272413,
+    "prob_away": 0.47288100583931236,
     "likely": [
       1,
-      1
+      2
     ],
     "neutral": false
   },
@@ -326,9 +326,9 @@
     "away": "Stati Uniti",
     "home_en": "Australia",
     "away_en": "United States",
-    "prob_home": 0.40946478815253023,
-    "prob_draw": 0.26670647741569653,
-    "prob_away": 0.3238287344317732,
+    "prob_home": 0.4290636278287681,
+    "prob_draw": 0.24991195984005407,
+    "prob_away": 0.3210244123311778,
     "likely": [
       1,
       0
@@ -342,11 +342,11 @@
     "away": "Turchia",
     "home_en": "Paraguay",
     "away_en": "Turkey",
-    "prob_home": 0.3364485669557842,
-    "prob_draw": 0.28572344972523844,
-    "prob_away": 0.3778279833189773,
+    "prob_home": 0.308729599826438,
+    "prob_draw": 0.2770949406112945,
+    "prob_away": 0.4141754595622674,
     "likely": [
-      1,
+      0,
       1
     ],
     "neutral": true
@@ -358,9 +358,9 @@
     "away": "Turchia",
     "home_en": "Australia",
     "away_en": "Turkey",
-    "prob_home": 0.3446251419235925,
-    "prob_draw": 0.28394872647066305,
-    "prob_away": 0.37142613160574456,
+    "prob_home": 0.3228150741797092,
+    "prob_draw": 0.276110943174954,
+    "prob_away": 0.4010739826453367,
     "likely": [
       1,
       1
@@ -374,9 +374,9 @@
     "away": "Stati Uniti",
     "home_en": "Paraguay",
     "away_en": "United States",
-    "prob_home": 0.38592013117697943,
-    "prob_draw": 0.2626738030730738,
-    "prob_away": 0.3514060657499468,
+    "prob_home": 0.4210211741205686,
+    "prob_draw": 0.2582661208944322,
+    "prob_away": 0.32071270498499915,
     "likely": [
       1,
       0
@@ -390,9 +390,9 @@
     "away": "Curaçao",
     "home_en": "Ivory Coast",
     "away_en": "Curacao",
-    "prob_home": 0.7366943666531679,
-    "prob_draw": 0.1635808904648104,
-    "prob_away": 0.0997247428820217,
+    "prob_home": 0.7222495392193491,
+    "prob_draw": 0.17042596027232462,
+    "prob_away": 0.10732450050832625,
     "likely": [
       2,
       0
@@ -406,9 +406,9 @@
     "away": "Germania",
     "home_en": "Ecuador",
     "away_en": "Germany",
-    "prob_home": 0.31309186932391925,
-    "prob_draw": 0.34284599270436067,
-    "prob_away": 0.3440621379717201,
+    "prob_home": 0.2961526002870944,
+    "prob_draw": 0.32925476009727866,
+    "prob_away": 0.37459263961562694,
     "likely": [
       1,
       1
@@ -422,9 +422,9 @@
     "away": "Ecuador",
     "home_en": "Ivory Coast",
     "away_en": "Ecuador",
-    "prob_home": 0.18488905054387542,
-    "prob_draw": 0.30317151039237505,
-    "prob_away": 0.5119394390637497,
+    "prob_home": 0.19594087879720645,
+    "prob_draw": 0.3235991257736325,
+    "prob_away": 0.4804599954291611,
     "likely": [
       0,
       1
@@ -438,12 +438,12 @@
     "away": "Germania",
     "home_en": "Curacao",
     "away_en": "Germany",
-    "prob_home": 0.0468007860117183,
-    "prob_draw": 0.13178017347337034,
-    "prob_away": 0.8214190405149113,
+    "prob_home": 0.035501701879042266,
+    "prob_draw": 0.11879137714789006,
+    "prob_away": 0.8457069209730677,
     "likely": [
       0,
-      4
+      3
     ],
     "neutral": true
   },
@@ -454,9 +454,9 @@
     "away": "Germania",
     "home_en": "Ivory Coast",
     "away_en": "Germany",
-    "prob_home": 0.1711854399305955,
-    "prob_draw": 0.25736101624685304,
-    "prob_away": 0.5714535438225514,
+    "prob_home": 0.17557760015524765,
+    "prob_draw": 0.24297361140177956,
+    "prob_away": 0.5814487884429728,
     "likely": [
       0,
       1
@@ -470,9 +470,9 @@
     "away": "Ecuador",
     "home_en": "Curacao",
     "away_en": "Ecuador",
-    "prob_home": 0.04886767701178028,
-    "prob_draw": 0.13423248859334638,
-    "prob_away": 0.8168998343948733,
+    "prob_home": 0.0418019700880099,
+    "prob_draw": 0.14293224682351682,
+    "prob_away": 0.8152657830884732,
     "likely": [
       0,
       2
@@ -486,9 +486,9 @@
     "away": "Paesi Bassi",
     "home_en": "Japan",
     "away_en": "Netherlands",
-    "prob_home": 0.28562978627366803,
-    "prob_draw": 0.32477135571218313,
-    "prob_away": 0.389598858014149,
+    "prob_home": 0.2833848080972513,
+    "prob_draw": 0.3134256179776414,
+    "prob_away": 0.4031895739251073,
     "likely": [
       1,
       1
@@ -502,9 +502,9 @@
     "away": "Tunisia",
     "home_en": "Sweden",
     "away_en": "Tunisia",
-    "prob_home": 0.38325377616639056,
-    "prob_draw": 0.30038586413946633,
-    "prob_away": 0.3163603596941433,
+    "prob_home": 0.3922354906079145,
+    "prob_draw": 0.2909085338362544,
+    "prob_away": 0.3168559755558312,
     "likely": [
       1,
       1
@@ -518,12 +518,12 @@
     "away": "Svezia",
     "home_en": "Japan",
     "away_en": "Sweden",
-    "prob_home": 0.5534431128316804,
-    "prob_draw": 0.25993097344569965,
-    "prob_away": 0.18662591372262002,
+    "prob_home": 0.5331066384748198,
+    "prob_draw": 0.2768961769749962,
+    "prob_away": 0.18999718455018408,
     "likely": [
       1,
-      0
+      1
     ],
     "neutral": true
   },
@@ -534,9 +534,9 @@
     "away": "Tunisia",
     "home_en": "Netherlands",
     "away_en": "Tunisia",
-    "prob_home": 0.6035917963304855,
-    "prob_draw": 0.26320201039327823,
-    "prob_away": 0.13320619327623645,
+    "prob_home": 0.615455627758557,
+    "prob_draw": 0.2637703942579357,
+    "prob_away": 0.12077397798350739,
     "likely": [
       1,
       0
@@ -550,9 +550,9 @@
     "away": "Tunisia",
     "home_en": "Japan",
     "away_en": "Tunisia",
-    "prob_home": 0.534277490136895,
-    "prob_draw": 0.3042304187537514,
-    "prob_away": 0.16149209110935347,
+    "prob_home": 0.5274801047136096,
+    "prob_draw": 0.32159418589746286,
+    "prob_away": 0.15092570938892752,
     "likely": [
       1,
       0
@@ -566,9 +566,9 @@
     "away": "Svezia",
     "home_en": "Netherlands",
     "away_en": "Sweden",
-    "prob_home": 0.6032074920802598,
-    "prob_draw": 0.23071010236140138,
-    "prob_away": 0.1660824055583388,
+    "prob_home": 0.6087706860501954,
+    "prob_draw": 0.22953092950396772,
+    "prob_away": 0.16169838444583687,
     "likely": [
       1,
       1
@@ -582,9 +582,9 @@
     "away": "Egitto",
     "home_en": "Belgium",
     "away_en": "Egypt",
-    "prob_home": 0.49604930344081405,
-    "prob_draw": 0.2934238405718102,
-    "prob_away": 0.2105268559873757,
+    "prob_home": 0.5335539238368746,
+    "prob_draw": 0.28231712032715356,
+    "prob_away": 0.18412895583597175,
     "likely": [
       1,
       0
@@ -598,9 +598,9 @@
     "away": "Nuova Zelanda",
     "home_en": "Iran",
     "away_en": "New Zealand",
-    "prob_home": 0.5893379068647618,
-    "prob_draw": 0.2420718576638067,
-    "prob_away": 0.16859023547143157,
+    "prob_home": 0.6825274350551951,
+    "prob_draw": 0.2038085059775181,
+    "prob_away": 0.11366405896728682,
     "likely": [
       1,
       0
@@ -614,9 +614,9 @@
     "away": "Iran",
     "home_en": "Belgium",
     "away_en": "Iran",
-    "prob_home": 0.42805452410106115,
-    "prob_draw": 0.270573151684248,
-    "prob_away": 0.3013723242146909,
+    "prob_home": 0.43885325549184456,
+    "prob_draw": 0.2721249764821215,
+    "prob_away": 0.28902176802603396,
     "likely": [
       1,
       1
@@ -630,9 +630,9 @@
     "away": "Nuova Zelanda",
     "home_en": "Egypt",
     "away_en": "New Zealand",
-    "prob_home": 0.5356926907904179,
-    "prob_draw": 0.2527142210001079,
-    "prob_away": 0.21159308820947423,
+    "prob_home": 0.6444461551202819,
+    "prob_draw": 0.22551745230085685,
+    "prob_away": 0.13003639257886127,
     "likely": [
       1,
       0
@@ -646,9 +646,9 @@
     "away": "Nuova Zelanda",
     "home_en": "Belgium",
     "away_en": "New Zealand",
-    "prob_home": 0.688894706681766,
-    "prob_draw": 0.17684036261943503,
-    "prob_away": 0.1342649306987991,
+    "prob_home": 0.7797876923079585,
+    "prob_draw": 0.1527966678443734,
+    "prob_away": 0.06741563984766814,
     "likely": [
       2,
       0
@@ -662,12 +662,12 @@
     "away": "Iran",
     "home_en": "Egypt",
     "away_en": "Iran",
-    "prob_home": 0.2842280913580645,
-    "prob_draw": 0.31136390568821487,
-    "prob_away": 0.4044080029537204,
+    "prob_home": 0.3066045391408807,
+    "prob_draw": 0.32135147843563433,
+    "prob_away": 0.3720439824234851,
     "likely": [
       0,
-      1
+      0
     ],
     "neutral": true
   },
@@ -678,9 +678,9 @@
     "away": "Capo Verde",
     "home_en": "Saudi Arabia",
     "away_en": "Cape Verde",
-    "prob_home": 0.3598811073737486,
-    "prob_draw": 0.291662402268303,
-    "prob_away": 0.3484564903579484,
+    "prob_home": 0.36765291484700335,
+    "prob_draw": 0.30885604402898215,
+    "prob_away": 0.32349104112401456,
     "likely": [
       1,
       0
@@ -694,9 +694,9 @@
     "away": "Uruguay",
     "home_en": "Spain",
     "away_en": "Uruguay",
-    "prob_home": 0.550680847737441,
-    "prob_draw": 0.2609442689052274,
-    "prob_away": 0.18837488335733163,
+    "prob_home": 0.5404744155886027,
+    "prob_draw": 0.26852701248429933,
+    "prob_away": 0.1909985719270981,
     "likely": [
       1,
       0
@@ -710,9 +710,9 @@
     "away": "Spagna",
     "home_en": "Saudi Arabia",
     "away_en": "Spain",
-    "prob_home": 0.058442491654849354,
-    "prob_draw": 0.09413516646582801,
-    "prob_away": 0.8474223418793225,
+    "prob_home": 0.04426301499661251,
+    "prob_draw": 0.08859696489188972,
+    "prob_away": 0.8671400201114978,
     "likely": [
       0,
       2
@@ -726,9 +726,9 @@
     "away": "Uruguay",
     "home_en": "Cape Verde",
     "away_en": "Uruguay",
-    "prob_home": 0.14937360870570687,
-    "prob_draw": 0.25050127719684584,
-    "prob_away": 0.6001251140974473,
+    "prob_home": 0.10631887049257391,
+    "prob_draw": 0.2142510342385581,
+    "prob_away": 0.679430095268868,
     "likely": [
       0,
       1
@@ -742,9 +742,9 @@
     "away": "Uruguay",
     "home_en": "Saudi Arabia",
     "away_en": "Uruguay",
-    "prob_home": 0.12125174389892329,
-    "prob_draw": 0.23535036993310324,
-    "prob_away": 0.6433978861679736,
+    "prob_home": 0.10928694862346144,
+    "prob_draw": 0.22436187134425153,
+    "prob_away": 0.666351180032287,
     "likely": [
       0,
       1
@@ -758,9 +758,9 @@
     "away": "Spagna",
     "home_en": "Cape Verde",
     "away_en": "Spain",
-    "prob_home": 0.0692387485786662,
-    "prob_draw": 0.10111735655278487,
-    "prob_away": 0.8296438948685491,
+    "prob_home": 0.037080010526087434,
+    "prob_draw": 0.07716544409609484,
+    "prob_away": 0.8857545453778177,
     "likely": [
       0,
       2
@@ -774,9 +774,9 @@
     "away": "Iraq",
     "home_en": "France",
     "away_en": "Iraq",
-    "prob_home": 0.7250618140011633,
-    "prob_draw": 0.1864490774147189,
-    "prob_away": 0.08848910858411774,
+    "prob_home": 0.7324171096927173,
+    "prob_draw": 0.1799049246011597,
+    "prob_away": 0.08767796570612309,
     "likely": [
       2,
       0
@@ -790,9 +790,9 @@
     "away": "Senegal",
     "home_en": "Norway",
     "away_en": "Senegal",
-    "prob_home": 0.3727809014947402,
-    "prob_draw": 0.2996261922596829,
-    "prob_away": 0.32759290624557696,
+    "prob_home": 0.3957429264732481,
+    "prob_draw": 0.2984780677813707,
+    "prob_away": 0.30577900574538114,
     "likely": [
       1,
       1
@@ -806,9 +806,9 @@
     "away": "Norvegia",
     "home_en": "France",
     "away_en": "Norway",
-    "prob_home": 0.4696339921110074,
-    "prob_draw": 0.24505555696783923,
-    "prob_away": 0.2853104509211534,
+    "prob_home": 0.46222007958235556,
+    "prob_draw": 0.24297252600011893,
+    "prob_away": 0.29480739441752557,
     "likely": [
       1,
       1
@@ -822,9 +822,9 @@
     "away": "Senegal",
     "home_en": "Iraq",
     "away_en": "Senegal",
-    "prob_home": 0.18446562991965162,
-    "prob_draw": 0.29164535799737334,
-    "prob_away": 0.523889012082975,
+    "prob_home": 0.17565915971157628,
+    "prob_draw": 0.29239612406117643,
+    "prob_away": 0.5319447162272471,
     "likely": [
       0,
       1
@@ -838,9 +838,9 @@
     "away": "Senegal",
     "home_en": "France",
     "away_en": "Senegal",
-    "prob_home": 0.5095702133169051,
-    "prob_draw": 0.26522138520816874,
-    "prob_away": 0.22520840147492618,
+    "prob_home": 0.49960801481095285,
+    "prob_draw": 0.28480944073204606,
+    "prob_away": 0.21558254445700106,
     "likely": [
       1,
       0
@@ -854,9 +854,9 @@
     "away": "Norvegia",
     "home_en": "Iraq",
     "away_en": "Norway",
-    "prob_home": 0.15504549541047724,
-    "prob_draw": 0.24064925032124415,
-    "prob_away": 0.6043052542682786,
+    "prob_home": 0.14093304783990052,
+    "prob_draw": 0.22374804791636255,
+    "prob_away": 0.6353189042437369,
     "likely": [
       0,
       1
@@ -870,9 +870,9 @@
     "away": "Argentina",
     "home_en": "Algeria",
     "away_en": "Argentina",
-    "prob_home": 0.12372642359556794,
-    "prob_draw": 0.23070066972490377,
-    "prob_away": 0.6455729066795283,
+    "prob_home": 0.12288334285643218,
+    "prob_draw": 0.23072951911039571,
+    "prob_away": 0.646387138033172,
     "likely": [
       0,
       1
@@ -886,12 +886,12 @@
     "away": "Giordania",
     "home_en": "Austria",
     "away_en": "Jordan",
-    "prob_home": 0.4998600866836863,
-    "prob_draw": 0.21473868530859866,
-    "prob_away": 0.2854012280077149,
+    "prob_home": 0.5248950786662052,
+    "prob_draw": 0.20991658950763212,
+    "prob_away": 0.2651883318261626,
     "likely": [
-      0,
-      1
+      2,
+      0
     ],
     "neutral": true
   },
@@ -902,9 +902,9 @@
     "away": "Austria",
     "home_en": "Algeria",
     "away_en": "Austria",
-    "prob_home": 0.35725409277459896,
-    "prob_draw": 0.27896305446943365,
-    "prob_away": 0.3637828527559672,
+    "prob_home": 0.38384142168986257,
+    "prob_draw": 0.2816452328584179,
+    "prob_away": 0.3345133454517194,
     "likely": [
       1,
       1
@@ -918,9 +918,9 @@
     "away": "Giordania",
     "home_en": "Argentina",
     "away_en": "Jordan",
-    "prob_home": 0.8037069481405855,
-    "prob_draw": 0.13115081273592522,
-    "prob_away": 0.06514223912348917,
+    "prob_home": 0.828847380321222,
+    "prob_draw": 0.11411806344584051,
+    "prob_away": 0.057034556232937496,
     "likely": [
       2,
       0
@@ -934,12 +934,12 @@
     "away": "Giordania",
     "home_en": "Algeria",
     "away_en": "Jordan",
-    "prob_home": 0.5334332000018246,
-    "prob_draw": 0.2118145471000904,
-    "prob_away": 0.254752252898085,
+    "prob_home": 0.5873654877196716,
+    "prob_draw": 0.2108692393670554,
+    "prob_away": 0.20176527291327306,
     "likely": [
-      1,
-      1
+      2,
+      0
     ],
     "neutral": true
   },
@@ -950,9 +950,9 @@
     "away": "Austria",
     "home_en": "Argentina",
     "away_en": "Austria",
-    "prob_home": 0.6097066769592997,
-    "prob_draw": 0.23455421346514366,
-    "prob_away": 0.1557391095755565,
+    "prob_home": 0.6380529425104016,
+    "prob_draw": 0.22321062147527604,
+    "prob_away": 0.13873643601432242,
     "likely": [
       1,
       0
@@ -966,9 +966,9 @@
     "away": "Portogallo",
     "home_en": "Colombia",
     "away_en": "Portugal",
-    "prob_home": 0.28258554928039425,
-    "prob_draw": 0.24795184137575235,
-    "prob_away": 0.46946260934385353,
+    "prob_home": 0.29443367333046017,
+    "prob_draw": 0.25114462084883665,
+    "prob_away": 0.4544217058207031,
     "likely": [
       0,
       1
@@ -982,9 +982,9 @@
     "away": "Uzbekistan",
     "home_en": "DR Congo",
     "away_en": "Uzbekistan",
-    "prob_home": 0.2853214767728238,
-    "prob_draw": 0.33112205392623617,
-    "prob_away": 0.38355646930094023,
+    "prob_home": 0.3103480306029991,
+    "prob_draw": 0.34645852658437004,
+    "prob_away": 0.34319344281263076,
     "likely": [
       0,
       0
@@ -998,9 +998,9 @@
     "away": "RD del Congo",
     "home_en": "Colombia",
     "away_en": "DR Congo",
-    "prob_home": 0.6322068825807886,
-    "prob_draw": 0.23691359400276485,
-    "prob_away": 0.13087952341644646,
+    "prob_home": 0.6399745368956379,
+    "prob_draw": 0.23928627686260476,
+    "prob_away": 0.12073918624175736,
     "likely": [
       1,
       0
@@ -1014,9 +1014,9 @@
     "away": "Uzbekistan",
     "home_en": "Portugal",
     "away_en": "Uzbekistan",
-    "prob_home": 0.6061772186421426,
-    "prob_draw": 0.22035467533270905,
-    "prob_away": 0.17346810602514828,
+    "prob_home": 0.6289592467956423,
+    "prob_draw": 0.21579505642165456,
+    "prob_away": 0.1552456967827031,
     "likely": [
       1,
       0
@@ -1030,9 +1030,9 @@
     "away": "Uzbekistan",
     "home_en": "Colombia",
     "away_en": "Uzbekistan",
-    "prob_home": 0.6161504885642666,
-    "prob_draw": 0.22248040351402074,
-    "prob_away": 0.1613691079217127,
+    "prob_home": 0.6483530101277719,
+    "prob_draw": 0.20994018013990687,
+    "prob_away": 0.14170680973232128,
     "likely": [
       1,
       0
@@ -1046,9 +1046,9 @@
     "away": "RD del Congo",
     "home_en": "Portugal",
     "away_en": "DR Congo",
-    "prob_home": 0.6349361306577214,
-    "prob_draw": 0.2314833611675234,
-    "prob_away": 0.1335805081747553,
+    "prob_home": 0.6457912376675662,
+    "prob_draw": 0.23697240450351562,
+    "prob_away": 0.11723635782891825,
     "likely": [
       1,
       0
@@ -1062,9 +1062,9 @@
     "away": "Ghana",
     "home_en": "Croatia",
     "away_en": "Ghana",
-    "prob_home": 0.6657117273217977,
-    "prob_draw": 0.21398317097576391,
-    "prob_away": 0.12030510170243845,
+    "prob_home": 0.6649924609083188,
+    "prob_draw": 0.2160032675754407,
+    "prob_away": 0.11900427151624053,
     "likely": [
       1,
       0
@@ -1078,9 +1078,9 @@
     "away": "Panama",
     "home_en": "England",
     "away_en": "Panama",
-    "prob_home": 0.706421435817653,
-    "prob_draw": 0.18160370175129278,
-    "prob_away": 0.11197486243105416,
+    "prob_home": 0.734572368928356,
+    "prob_draw": 0.1855222034381923,
+    "prob_away": 0.07990542763345178,
     "likely": [
       2,
       0
@@ -1094,9 +1094,9 @@
     "away": "Inghilterra",
     "home_en": "Croatia",
     "away_en": "England",
-    "prob_home": 0.1937266105626805,
-    "prob_draw": 0.3025197072998973,
-    "prob_away": 0.5037536821374223,
+    "prob_home": 0.19733204582729705,
+    "prob_draw": 0.30203437765199537,
+    "prob_away": 0.5006335765207076,
     "likely": [
       0,
       1
@@ -1110,9 +1110,9 @@
     "away": "Panama",
     "home_en": "Ghana",
     "away_en": "Panama",
-    "prob_home": 0.3050519257774814,
-    "prob_draw": 0.2557010987395454,
-    "prob_away": 0.43924697548297303,
+    "prob_home": 0.3057745440512052,
+    "prob_draw": 0.26965829032859145,
+    "prob_away": 0.42456716562020336,
     "likely": [
       0,
       1
@@ -1126,9 +1126,9 @@
     "away": "Panama",
     "home_en": "Croatia",
     "away_en": "Panama",
-    "prob_home": 0.5449655656536045,
-    "prob_draw": 0.20378642060456237,
-    "prob_away": 0.2512480137418332,
+    "prob_home": 0.5969315590988292,
+    "prob_draw": 0.21109337988510601,
+    "prob_away": 0.19197506101606485,
     "likely": [
       2,
       0
@@ -1142,9 +1142,9 @@
     "away": "Inghilterra",
     "home_en": "Ghana",
     "away_en": "England",
-    "prob_home": 0.07116383611009568,
-    "prob_draw": 0.15515123042718446,
-    "prob_away": 0.7736849334627198,
+    "prob_home": 0.0944126475647952,
+    "prob_draw": 0.1587832679935563,
+    "prob_away": 0.7468040844416484,
     "likely": [
       0,
       2

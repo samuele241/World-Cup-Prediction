@@ -21,13 +21,13 @@
       "english_name": "South Africa",
       "group": "A",
       "confederation": "CAF",
-      "elo": 1649,
+      "elo": 1660,
       "historical_stats": {
-        "matches_played": 453,
-        "wins": 196,
+        "matches_played": 454,
+        "wins": 197,
         "draws": 143,
         "losses": 114,
-        "goals_scored": 566,
+        "goals_scored": 567,
         "goals_conceded": 408,
         "max_elo": 1762
       }
@@ -87,12 +87,12 @@
       "confederation": "UEFA",
       "elo": 1933,
       "historical_stats": {
-        "matches_played": 380,
+        "matches_played": 381,
         "wins": 174,
-        "draws": 103,
+        "draws": 104,
         "losses": 103,
-        "goals_scored": 618,
-        "goals_conceded": 409,
+        "goals_scored": 619,
+        "goals_conceded": 410,
         "max_elo": 1981
       }
     },
@@ -101,11 +101,11 @@
       "english_name": "Qatar",
       "group": "B",
       "confederation": "AFC",
-      "elo": 1541,
+      "elo": 1540,
       "historical_stats": {
-        "matches_played": 500,
+        "matches_played": 501,
         "wins": 214,
-        "draws": 124,
+        "draws": 125,
         "losses": 162,
         "goals_scored": 744,
         "goals_conceded": 573,
@@ -117,14 +117,14 @@
       "english_name": "Bosnia and Herzegovina",
       "group": "B",
       "confederation": "UEFA",
-      "elo": 1622,
+      "elo": 1628,
       "historical_stats": {
-        "matches_played": 282,
+        "matches_played": 283,
         "wins": 104,
-        "draws": 66,
+        "draws": 67,
         "losses": 112,
-        "goals_scored": 387,
-        "goals_conceded": 387,
+        "goals_scored": 388,
+        "goals_conceded": 388,
         "max_elo": 1837
       }
     },
@@ -133,14 +133,14 @@
       "english_name": "Brazil",
       "group": "C",
       "confederation": "CONMEBOL",
-      "elo": 2046,
+      "elo": 2050,
       "historical_stats": {
-        "matches_played": 529,
-        "wins": 340,
+        "matches_played": 530,
+        "wins": 341,
         "draws": 114,
         "losses": 75,
-        "goals_scored": 1128,
-        "goals_conceded": 399,
+        "goals_scored": 1130,
+        "goals_conceded": 400,
         "max_elo": 2244
       }
     },
@@ -181,13 +181,13 @@
       "english_name": "Scotland",
       "group": "C",
       "confederation": "UEFA",
-      "elo": 1818,
+      "elo": 1832,
       "historical_stats": {
-        "matches_played": 331,
-        "wins": 140,
+        "matches_played": 332,
+        "wins": 141,
         "draws": 71,
         "losses": 120,
-        "goals_scored": 417,
+        "goals_scored": 421,
         "goals_conceded": 389,
         "max_elo": 1873
       }
@@ -197,14 +197,14 @@
       "english_name": "United States",
       "group": "D",
       "confederation": "CONCACAF",
-      "elo": 1830,
+      "elo": 1821,
       "historical_stats": {
-        "matches_played": 617,
+        "matches_played": 618,
         "wins": 302,
         "draws": 130,
-        "losses": 185,
-        "goals_scored": 988,
-        "goals_conceded": 635,
+        "losses": 186,
+        "goals_scored": 989,
+        "goals_conceded": 637,
         "max_elo": 1977
       }
     },
@@ -229,14 +229,14 @@
       "english_name": "Australia",
       "group": "D",
       "confederation": "AFC",
-      "elo": 1903,
+      "elo": 1904,
       "historical_stats": {
-        "matches_played": 381,
+        "matches_played": 382,
         "wins": 204,
-        "draws": 75,
+        "draws": 76,
         "losses": 102,
-        "goals_scored": 754,
-        "goals_conceded": 345,
+        "goals_scored": 755,
+        "goals_conceded": 346,
         "max_elo": 1946
       }
     },
@@ -245,15 +245,15 @@
       "english_name": "Turkey",
       "group": "D",
       "confederation": "UEFA",
-      "elo": 1945,
+      "elo": 1952,
       "historical_stats": {
-        "matches_played": 396,
-        "wins": 181,
+        "matches_played": 397,
+        "wins": 182,
         "draws": 100,
         "losses": 115,
-        "goals_scored": 604,
-        "goals_conceded": 469,
-        "max_elo": 1945
+        "goals_scored": 606,
+        "goals_conceded": 470,
+        "max_elo": 1952
       }
     },
     "Germania": {
@@ -261,14 +261,14 @@
       "english_name": "Germany",
       "group": "E",
       "confederation": "UEFA",
-      "elo": 1970,
+      "elo": 1979,
       "historical_stats": {
-        "matches_played": 480,
-        "wins": 289,
+        "matches_played": 481,
+        "wins": 290,
         "draws": 105,
         "losses": 86,
-        "goals_scored": 1062,
-        "goals_conceded": 491,
+        "goals_scored": 1064,
+        "goals_conceded": 492,
         "max_elo": 2236
       }
     },
@@ -277,13 +277,13 @@
       "english_name": "Curacao",
       "group": "E",
       "confederation": "CONCACAF",
-      "elo": 1615,
+      "elo": 1617,
       "historical_stats": {
-        "matches_played": 175,
-        "wins": 56,
+        "matches_played": 176,
+        "wins": 57,
         "draws": 45,
         "losses": 74,
-        "goals_scored": 267,
+        "goals_scored": 271,
         "goals_conceded": 260,
         "max_elo": 1656
       }
@@ -357,14 +357,14 @@
       "english_name": "Tunisia",
       "group": "F",
       "confederation": "CAF",
-      "elo": 1750,
+      "elo": 1743,
       "historical_stats": {
-        "matches_played": 453,
+        "matches_played": 454,
         "wins": 212,
         "draws": 135,
-        "losses": 106,
+        "losses": 107,
         "goals_scored": 676,
-        "goals_conceded": 402,
+        "goals_conceded": 407,
         "max_elo": 1891
       }
     },
@@ -389,13 +389,13 @@
       "english_name": "Belgium",
       "group": "G",
       "confederation": "UEFA",
-      "elo": 1917,
+      "elo": 1924,
       "historical_stats": {
-        "matches_played": 373,
-        "wins": 193,
+        "matches_played": 374,
+        "wins": 194,
         "draws": 86,
         "losses": 94,
-        "goals_scored": 689,
+        "goals_scored": 694,
         "goals_conceded": 394,
         "max_elo": 2191
       }
@@ -405,14 +405,14 @@
       "english_name": "Egypt",
       "group": "G",
       "confederation": "CAF",
-      "elo": 1796,
+      "elo": 1793,
       "historical_stats": {
-        "matches_played": 509,
+        "matches_played": 510,
         "wins": 262,
         "draws": 129,
-        "losses": 118,
-        "goals_scored": 823,
-        "goals_conceded": 448,
+        "losses": 119,
+        "goals_scored": 824,
+        "goals_conceded": 450,
         "max_elo": 1924
       }
     },
@@ -437,14 +437,14 @@
       "english_name": "New Zealand",
       "group": "G",
       "confederation": "OFC",
-      "elo": 1734,
+      "elo": 1731,
       "historical_stats": {
-        "matches_played": 233,
+        "matches_played": 234,
         "wins": 90,
         "draws": 39,
-        "losses": 104,
+        "losses": 105,
         "goals_scored": 356,
-        "goals_conceded": 306,
+        "goals_conceded": 307,
         "max_elo": 1828
       }
     },
@@ -469,14 +469,14 @@
       "english_name": "Cape Verde",
       "group": "H",
       "confederation": "CAF",
-      "elo": 1692,
+      "elo": 1660,
       "historical_stats": {
-        "matches_played": 199,
+        "matches_played": 200,
         "wins": 80,
         "draws": 51,
-        "losses": 68,
+        "losses": 69,
         "goals_scored": 226,
-        "goals_conceded": 210,
+        "goals_conceded": 213,
         "max_elo": 1696
       }
     },
@@ -581,13 +581,13 @@
       "english_name": "Argentina",
       "group": "J",
       "confederation": "CONMEBOL",
-      "elo": 2178,
+      "elo": 2180,
       "historical_stats": {
-        "matches_played": 466,
-        "wins": 277,
+        "matches_played": 467,
+        "wins": 278,
         "draws": 113,
         "losses": 76,
-        "goals_scored": 848,
+        "goals_scored": 850,
         "goals_conceded": 393,
         "max_elo": 2234
       }
@@ -645,14 +645,14 @@
       "english_name": "Portugal",
       "group": "K",
       "confederation": "UEFA",
-      "elo": 2034,
+      "elo": 2036,
       "historical_stats": {
-        "matches_played": 411,
-        "wins": 238,
+        "matches_played": 412,
+        "wins": 239,
         "draws": 103,
         "losses": 70,
-        "goals_scored": 826,
-        "goals_conceded": 325,
+        "goals_scored": 828,
+        "goals_conceded": 326,
         "max_elo": 2096
       }
     },
@@ -709,13 +709,13 @@
       "english_name": "England",
       "group": "L",
       "confederation": "UEFA",
-      "elo": 2066,
+      "elo": 2069,
       "historical_stats": {
-        "matches_played": 428,
-        "wins": 245,
+        "matches_played": 429,
+        "wins": 246,
         "draws": 111,
         "losses": 72,
-        "goals_scored": 798,
+        "goals_scored": 799,
         "goals_conceded": 323,
         "max_elo": 2087
       }
@@ -741,14 +741,14 @@
       "english_name": "Panama",
       "group": "L",
       "confederation": "CONCACAF",
-      "elo": 1864,
+      "elo": 1858,
       "historical_stats": {
-        "matches_played": 401,
+        "matches_played": 402,
         "wins": 148,
-        "draws": 101,
+        "draws": 102,
         "losses": 152,
-        "goals_scored": 500,
-        "goals_conceded": 531,
+        "goals_scored": 501,
+        "goals_conceded": 532,
         "max_elo": 1901
       }
     },

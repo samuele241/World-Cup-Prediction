@@ -1,459 +1,45 @@
 {
-  "Algeria": {
+  "Iran": {
     "top_scorers": [
       {
-        "name": "Riyad Mahrez",
-        "goals": 12,
-        "pens": 2
+        "name": "Mehdi Taremi",
+        "goals": 25,
+        "pens": 4
       },
       {
-        "name": "Mohamed Amoura",
+        "name": "Alireza Jahanbakhsh",
         "goals": 8,
-        "pens": 2
-      },
-      {
-        "name": "Ramiz Zerrouki",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Aïssa Mandi",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Farès Chaïbi",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Mohamed El Amine Amoura",
-        "goals": 2,
-        "pens": 0
-      }
-    ],
-    "total_goals": 71,
-    "by_minute": {
-      "0-15": 0.07,
-      "16-30": 0.225,
-      "31-45": 0.197,
-      "46-60": 0.169,
-      "61-75": 0.127,
-      "76-90": 0.183,
-      "90+": 0.028
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Croatia": {
-    "top_scorers": [
-      {
-        "name": "Andrej Kramarić",
-        "goals": 23,
-        "pens": 2
-      },
-      {
-        "name": "Ivan Perišić",
-        "goals": 17,
-        "pens": 1
-      },
-      {
-        "name": "Luka Modrić",
-        "goals": 14,
-        "pens": 6
-      },
-      {
-        "name": "Nikola Vlašić",
-        "goals": 9,
-        "pens": 0
-      },
-      {
-        "name": "Mario Pašalić",
-        "goals": 9,
-        "pens": 0
-      },
-      {
-        "name": "Mateo Kovačić",
-        "goals": 4,
-        "pens": 0
-      }
-    ],
-    "total_goals": 136,
-    "by_minute": {
-      "0-15": 0.096,
-      "16-30": 0.132,
-      "31-45": 0.162,
-      "46-60": 0.147,
-      "61-75": 0.228,
-      "76-90": 0.199,
-      "90+": 0.037
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Brazil": {
-    "top_scorers": [
-      {
-        "name": "Neymar",
-        "goals": 16,
-        "pens": 6
-      },
-      {
-        "name": "Raphinha",
-        "goals": 9,
         "pens": 3
       },
       {
-        "name": "Lucas Paquetá",
+        "name": "Mohammad Mohebi",
         "goals": 8,
-        "pens": 1
+        "pens": 0
       },
       {
-        "name": "Vinícius Júnior",
+        "name": "Mehdi Ghayedi",
         "goals": 6,
         "pens": 0
       },
       {
-        "name": "Casemiro",
-        "goals": 4,
+        "name": "Hossein Kanaanizadegan",
+        "goals": 3,
         "pens": 0
       },
       {
-        "name": "Marquinhos",
-        "goals": 4,
-        "pens": 0
-      }
-    ],
-    "total_goals": 109,
-    "by_minute": {
-      "0-15": 0.11,
-      "16-30": 0.128,
-      "31-45": 0.183,
-      "46-60": 0.101,
-      "61-75": 0.202,
-      "76-90": 0.266,
-      "90+": 0.009
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Argentina": {
-    "top_scorers": [
-      {
-        "name": "Lionel Messi",
-        "goals": 29,
-        "pens": 8
-      },
-      {
-        "name": "Lautaro Martínez",
-        "goals": 22,
-        "pens": 0
-      },
-      {
-        "name": "Julián Álvarez",
-        "goals": 7,
-        "pens": 0
-      },
-      {
-        "name": "Nicolás González",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Julián Alvarez",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Enzo Fernández",
+        "name": "Ramin Rezaeian",
         "goals": 3,
         "pens": 0
       }
     ],
     "total_goals": 110,
     "by_minute": {
-      "0-15": 0.182,
+      "0-15": 0.127,
       "16-30": 0.118,
-      "31-45": 0.255,
-      "46-60": 0.091,
-      "61-75": 0.127,
-      "76-90": 0.209,
-      "90+": 0.018
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Germany": {
-    "top_scorers": [
-      {
-        "name": "Kai Havertz",
-        "goals": 14,
-        "pens": 3
-      },
-      {
-        "name": "Leroy Sané",
-        "goals": 12,
-        "pens": 0
-      },
-      {
-        "name": "Leon Goretzka",
-        "goals": 8,
-        "pens": 0
-      },
-      {
-        "name": "Jamal Musiala",
-        "goals": 7,
-        "pens": 0
-      },
-      {
-        "name": "Florian Wirtz",
-        "goals": 7,
-        "pens": 0
-      },
-      {
-        "name": "Joshua Kimmich",
-        "goals": 6,
-        "pens": 2
-      }
-    ],
-    "total_goals": 151,
-    "by_minute": {
-      "0-15": 0.139,
-      "16-30": 0.139,
-      "31-45": 0.139,
-      "46-60": 0.219,
-      "61-75": 0.172,
-      "76-90": 0.192,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Tunisia": {
-    "top_scorers": [
-      {
-        "name": "Ellyes Skhiri",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Elias Achouri",
-        "goals": 3,
-        "pens": 1
-      },
-      {
-        "name": "Elias Saad",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Dylan Bronn",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Hazem Mastouri",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Firas Chaouat",
-        "goals": 2,
-        "pens": 0
-      }
-    ],
-    "total_goals": 58,
-    "by_minute": {
-      "0-15": 0.121,
-      "16-30": 0.069,
-      "31-45": 0.19,
+      "31-45": 0.218,
       "46-60": 0.155,
-      "61-75": 0.172,
-      "76-90": 0.293,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Ghana": {
-    "top_scorers": [
-      {
-        "name": "Jordan Ayew",
-        "goals": 11,
-        "pens": 4
-      },
-      {
-        "name": "Thomas Partey",
-        "goals": 7,
-        "pens": 0
-      },
-      {
-        "name": "André Ayew",
-        "goals": 6,
-        "pens": 1
-      },
-      {
-        "name": "Iñaki Williams",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Ernest Nuamah",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Richmond Boakye",
-        "goals": 1,
-        "pens": 0
-      }
-    ],
-    "total_goals": 48,
-    "by_minute": {
-      "0-15": 0.146,
-      "16-30": 0.104,
-      "31-45": 0.167,
-      "46-60": 0.208,
-      "61-75": 0.25,
-      "76-90": 0.125,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Australia": {
-    "top_scorers": [
-      {
-        "name": "Harry Souttar",
-        "goals": 9,
-        "pens": 0
-      },
-      {
-        "name": "Jackson Irvine",
-        "goals": 9,
-        "pens": 0
-      },
-      {
-        "name": "Kusini Yengi",
-        "goals": 6,
-        "pens": 1
-      },
-      {
-        "name": "Mathew Leckie",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Awer Mabil",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Ajdin Hrustic",
-        "goals": 4,
-        "pens": 0
-      }
-    ],
-    "total_goals": 100,
-    "by_minute": {
-      "0-15": 0.15,
-      "16-30": 0.2,
-      "31-45": 0.19,
-      "46-60": 0.15,
-      "61-75": 0.11,
-      "76-90": 0.2,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Haiti": {
-    "top_scorers": [
-      {
-        "name": "Duckens Nazon",
-        "goals": 13,
-        "pens": 2
-      },
-      {
-        "name": "Frantzdy Pierrot",
-        "goals": 10,
-        "pens": 0
-      },
-      {
-        "name": "Danley Jean Jacques",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Ricardo Adé",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Louicius Don Deedson",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Ruben Providence",
-        "goals": 2,
-        "pens": 0
-      }
-    ],
-    "total_goals": 50,
-    "by_minute": {
-      "0-15": 0.08,
-      "16-30": 0.12,
-      "31-45": 0.18,
-      "46-60": 0.2,
-      "61-75": 0.16,
-      "76-90": 0.26,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Switzerland": {
-    "top_scorers": [
-      {
-        "name": "Breel Embolo",
-        "goals": 15,
-        "pens": 0
-      },
-      {
-        "name": "Remo Freuler",
-        "goals": 10,
-        "pens": 0
-      },
-      {
-        "name": "Zeki Amdouni",
-        "goals": 9,
-        "pens": 1
-      },
-      {
-        "name": "Granit Xhaka",
-        "goals": 7,
-        "pens": 2
-      },
-      {
-        "name": "Ruben Vargas",
-        "goals": 6,
-        "pens": 0
-      },
-      {
-        "name": "Cedric Itten",
-        "goals": 5,
-        "pens": 0
-      }
-    ],
-    "total_goals": 128,
-    "by_minute": {
-      "0-15": 0.125,
-      "16-30": 0.164,
-      "31-45": 0.195,
-      "46-60": 0.188,
-      "61-75": 0.125,
-      "76-90": 0.203,
+      "61-75": 0.136,
+      "76-90": 0.245,
       "90+": 0.0
     },
     "since": "2018",
@@ -505,140 +91,186 @@
     "since": "2018",
     "squad": true
   },
-  "Iraq": {
+  "DR Congo": {
     "top_scorers": [
       {
-        "name": "Aymen Hussein",
-        "goals": 18,
-        "pens": 3
+        "name": "Cédric Bakambu",
+        "goals": 7,
+        "pens": 1
       },
       {
-        "name": "Mohanad Ali",
-        "goals": 11,
-        "pens": 0
+        "name": "Yoane Wissa",
+        "goals": 6,
+        "pens": 1
       },
       {
-        "name": "Ali Adnan Kadhim",
-        "goals": 3,
-        "pens": 2
-      },
-      {
-        "name": "Ibrahim Bayesh",
+        "name": "Chancel Mbemba",
         "goals": 3,
         "pens": 0
       },
       {
-        "name": "Amir Al-Ammari",
+        "name": "Gaël Kakuta",
         "goals": 3,
-        "pens": 2
+        "pens": 1
       },
       {
-        "name": "Ali Al-Hamadi",
+        "name": "Théo Bongonda",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Meschak Elia",
         "goals": 3,
         "pens": 0
       }
     ],
-    "total_goals": 65,
+    "total_goals": 46,
+    "by_minute": {
+      "0-15": 0.196,
+      "16-30": 0.152,
+      "31-45": 0.217,
+      "46-60": 0.043,
+      "61-75": 0.13,
+      "76-90": 0.239,
+      "90+": 0.022
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Ghana": {
+    "top_scorers": [
+      {
+        "name": "Jordan Ayew",
+        "goals": 11,
+        "pens": 4
+      },
+      {
+        "name": "Thomas Partey",
+        "goals": 7,
+        "pens": 0
+      },
+      {
+        "name": "André Ayew",
+        "goals": 6,
+        "pens": 1
+      },
+      {
+        "name": "Iñaki Williams",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Ernest Nuamah",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Richmond Boakye",
+        "goals": 1,
+        "pens": 0
+      }
+    ],
+    "total_goals": 48,
+    "by_minute": {
+      "0-15": 0.146,
+      "16-30": 0.104,
+      "31-45": 0.167,
+      "46-60": 0.208,
+      "61-75": 0.25,
+      "76-90": 0.125,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Spain": {
+    "top_scorers": [
+      {
+        "name": "Ferran Torres",
+        "goals": 21,
+        "pens": 1
+      },
+      {
+        "name": "Mikel Oyarzabal",
+        "goals": 18,
+        "pens": 3
+      },
+      {
+        "name": "Dani Olmo",
+        "goals": 10,
+        "pens": 0
+      },
+      {
+        "name": "Mikel Merino",
+        "goals": 10,
+        "pens": 0
+      },
+      {
+        "name": "Lamine Yamal",
+        "goals": 6,
+        "pens": 1
+      },
+      {
+        "name": "Fabián Ruiz",
+        "goals": 5,
+        "pens": 0
+      }
+    ],
+    "total_goals": 188,
     "by_minute": {
       "0-15": 0.138,
-      "16-30": 0.108,
-      "31-45": 0.169,
-      "46-60": 0.123,
-      "61-75": 0.123,
-      "76-90": 0.338,
-      "90+": 0.0
+      "16-30": 0.16,
+      "31-45": 0.165,
+      "46-60": 0.144,
+      "61-75": 0.17,
+      "76-90": 0.202,
+      "90+": 0.021
     },
     "since": "2018",
     "squad": true
   },
-  "Curacao": {
+  "Brazil": {
     "top_scorers": [
       {
-        "name": "Juninho Bacuna",
-        "goals": 5,
-        "pens": 0
+        "name": "Neymar",
+        "goals": 16,
+        "pens": 6
       },
       {
-        "name": "Kenji Gorré",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Gervane Kastaneer",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Leandro Bacuna",
-        "goals": 4,
-        "pens": 1
-      },
-      {
-        "name": "Jeremy Antonisse",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Tahith Chong",
-        "goals": 2,
-        "pens": 0
-      }
-    ],
-    "total_goals": 47,
-    "by_minute": {
-      "0-15": 0.213,
-      "16-30": 0.149,
-      "31-45": 0.128,
-      "46-60": 0.128,
-      "61-75": 0.128,
-      "76-90": 0.255,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Scotland": {
-    "top_scorers": [
-      {
-        "name": "John McGinn",
-        "goals": 18,
-        "pens": 0
-      },
-      {
-        "name": "Scott McTominay",
-        "goals": 14,
-        "pens": 1
-      },
-      {
-        "name": "Lyndon Dykes",
-        "goals": 10,
-        "pens": 1
-      },
-      {
-        "name": "Ryan Christie",
-        "goals": 8,
+        "name": "Raphinha",
+        "goals": 9,
         "pens": 3
       },
       {
-        "name": "Ché Adams",
+        "name": "Lucas Paquetá",
+        "goals": 8,
+        "pens": 1
+      },
+      {
+        "name": "Vinícius Júnior",
+        "goals": 6,
+        "pens": 0
+      },
+      {
+        "name": "Casemiro",
         "goals": 4,
         "pens": 0
       },
       {
-        "name": "Kenny McLean",
-        "goals": 3,
+        "name": "Marquinhos",
+        "goals": 4,
         "pens": 0
       }
     ],
-    "total_goals": 98,
+    "total_goals": 109,
     "by_minute": {
-      "0-15": 0.184,
-      "16-30": 0.092,
-      "31-45": 0.133,
-      "46-60": 0.184,
-      "61-75": 0.153,
-      "76-90": 0.255,
-      "90+": 0.0
+      "0-15": 0.11,
+      "16-30": 0.128,
+      "31-45": 0.183,
+      "46-60": 0.101,
+      "61-75": 0.202,
+      "76-90": 0.266,
+      "90+": 0.009
     },
     "since": "2018",
     "squad": true
@@ -689,600 +321,94 @@
     "since": "2018",
     "squad": true
   },
-  "Egypt": {
+  "Canada": {
     "top_scorers": [
       {
-        "name": "Mohamed Salah",
-        "goals": 20,
-        "pens": 5
-      },
-      {
-        "name": "Omar Marmoush",
-        "goals": 5,
-        "pens": 1
-      },
-      {
-        "name": "Mohamed Abdelmonem",
-        "goals": 1,
-        "pens": 0
-      },
-      {
-        "name": "Ibrahim Adel",
-        "goals": 1,
-        "pens": 0
-      },
-      {
-        "name": "Marwan Attia",
-        "goals": 1,
-        "pens": 0
-      },
-      {
-        "name": "Yasser Ibrahim",
-        "goals": 1,
-        "pens": 0
-      }
-    ],
-    "total_goals": 56,
-    "by_minute": {
-      "0-15": 0.161,
-      "16-30": 0.089,
-      "31-45": 0.286,
-      "46-60": 0.107,
-      "61-75": 0.196,
-      "76-90": 0.107,
-      "90+": 0.054
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "South Africa": {
-    "top_scorers": [
-      {
-        "name": "Evidence Makgopa",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Lyle Foster",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Oswin Appollis",
-        "goals": 4,
-        "pens": 1
-      },
-      {
-        "name": "Themba Zwane",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Khuliso Mudau",
-        "goals": 1,
-        "pens": 0
-      },
-      {
-        "name": "Thapelo Maseko",
-        "goals": 1,
-        "pens": 0
-      }
-    ],
-    "total_goals": 35,
-    "by_minute": {
-      "0-15": 0.171,
-      "16-30": 0.143,
-      "31-45": 0.086,
-      "46-60": 0.114,
-      "61-75": 0.2,
-      "76-90": 0.286,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Jordan": {
-    "top_scorers": [
-      {
-        "name": "Musa Al-Taamari",
-        "goals": 11,
-        "pens": 1
-      },
-      {
-        "name": "Ali Olwan",
-        "goals": 9,
-        "pens": 3
-      },
-      {
-        "name": "Yazan Al-Arab",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Mahmoud Al-Mardi",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Noor Al-Rawabdeh",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Nizar Al-Rashdan",
-        "goals": 1,
-        "pens": 0
-      }
-    ],
-    "total_goals": 59,
-    "by_minute": {
-      "0-15": 0.153,
-      "16-30": 0.169,
-      "31-45": 0.169,
-      "46-60": 0.153,
-      "61-75": 0.169,
-      "76-90": 0.186,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "South Korea": {
-    "top_scorers": [
-      {
-        "name": "Son Heung-min",
-        "goals": 22,
-        "pens": 7
-      },
-      {
-        "name": "Hwang Hee-chan",
-        "goals": 10,
+        "name": "Jonathan David",
+        "goals": 19,
         "pens": 2
       },
       {
-        "name": "Lee Kang-in",
-        "goals": 8,
+        "name": "Cyle Larin",
+        "goals": 17,
+        "pens": 2
+      },
+      {
+        "name": "Tajon Buchanan",
+        "goals": 7,
         "pens": 0
       },
       {
-        "name": "Lee Jae-sung",
+        "name": "Alphonso Davies",
         "goals": 6,
+        "pens": 1
+      },
+      {
+        "name": "Jonathan Osorio",
+        "goals": 3,
         "pens": 0
       },
       {
-        "name": "Cho Gue-sung",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Oh Hyeon-gyu",
-        "goals": 4,
+        "name": "Stephen Eustáquio",
+        "goals": 3,
         "pens": 0
       }
     ],
-    "total_goals": 97,
+    "total_goals": 99,
     "by_minute": {
-      "0-15": 0.113,
-      "16-30": 0.103,
-      "31-45": 0.165,
-      "46-60": 0.175,
-      "61-75": 0.186,
-      "76-90": 0.237,
-      "90+": 0.021
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Panama": {
-    "top_scorers": [
-      {
-        "name": "Ismael Díaz",
-        "goals": 12,
-        "pens": 2
-      },
-      {
-        "name": "Cecilio Waterman",
-        "goals": 9,
-        "pens": 0
-      },
-      {
-        "name": "José Fajardo",
-        "goals": 8,
-        "pens": 0
-      },
-      {
-        "name": "José Luis Rodríguez",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Yoel Bárcenas",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "César Yanis",
-        "goals": 4,
-        "pens": 0
-      }
-    ],
-    "total_goals": 96,
-    "by_minute": {
-      "0-15": 0.094,
-      "16-30": 0.167,
-      "31-45": 0.115,
-      "46-60": 0.188,
-      "61-75": 0.156,
-      "76-90": 0.271,
+      "0-15": 0.121,
+      "16-30": 0.182,
+      "31-45": 0.111,
+      "46-60": 0.152,
+      "61-75": 0.242,
+      "76-90": 0.182,
       "90+": 0.01
     },
     "since": "2018",
     "squad": true
   },
-  "Ivory Coast": {
+  "Tunisia": {
     "top_scorers": [
       {
-        "name": "Franck Kessié",
-        "goals": 6,
-        "pens": 2
-      },
-      {
-        "name": "Seko Fofana",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Amad Diallo",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Nicolas Pépé",
+        "name": "Ellyes Skhiri",
         "goals": 3,
         "pens": 0
       },
       {
-        "name": "Simon Adingra",
+        "name": "Elias Achouri",
+        "goals": 3,
+        "pens": 1
+      },
+      {
+        "name": "Elias Saad",
         "goals": 3,
         "pens": 0
       },
       {
-        "name": "Evann Guessand",
-        "goals": 3,
-        "pens": 0
-      }
-    ],
-    "total_goals": 65,
-    "by_minute": {
-      "0-15": 0.123,
-      "16-30": 0.138,
-      "31-45": 0.169,
-      "46-60": 0.123,
-      "61-75": 0.138,
-      "76-90": 0.292,
-      "90+": 0.015
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Morocco": {
-    "top_scorers": [
-      {
-        "name": "Ayoub El Kaabi",
-        "goals": 12,
+        "name": "Dylan Bronn",
+        "goals": 2,
         "pens": 0
       },
       {
-        "name": "Brahim Díaz",
-        "goals": 6,
-        "pens": 2
-      },
-      {
-        "name": "Achraf Hakimi",
-        "goals": 5,
+        "name": "Hazem Mastouri",
+        "goals": 2,
         "pens": 0
       },
       {
-        "name": "Azzedine Ounahi",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Ismael Saibari",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Nayef Aguerd",
+        "name": "Firas Chaouat",
         "goals": 2,
         "pens": 0
       }
     ],
-    "total_goals": 78,
+    "total_goals": 58,
     "by_minute": {
-      "0-15": 0.154,
-      "16-30": 0.192,
-      "31-45": 0.128,
-      "46-60": 0.141,
-      "61-75": 0.192,
-      "76-90": 0.192,
+      "0-15": 0.121,
+      "16-30": 0.069,
+      "31-45": 0.19,
+      "46-60": 0.155,
+      "61-75": 0.172,
+      "76-90": 0.293,
       "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Norway": {
-    "top_scorers": [
-      {
-        "name": "Erling Haaland",
-        "goals": 46,
-        "pens": 5
-      },
-      {
-        "name": "Alexander Sørloth",
-        "goals": 21,
-        "pens": 0
-      },
-      {
-        "name": "Antonio Nusa",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Thelo Aasgaard",
-        "goals": 5,
-        "pens": 1
-      },
-      {
-        "name": "Martin Ødegaard",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Kristian Thorstvedt",
-        "goals": 3,
-        "pens": 0
-      }
-    ],
-    "total_goals": 124,
-    "by_minute": {
-      "0-15": 0.137,
-      "16-30": 0.113,
-      "31-45": 0.226,
-      "46-60": 0.153,
-      "61-75": 0.194,
-      "76-90": 0.177,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Colombia": {
-    "top_scorers": [
-      {
-        "name": "Luis Díaz",
-        "goals": 16,
-        "pens": 1
-      },
-      {
-        "name": "James Rodríguez",
-        "goals": 6,
-        "pens": 4
-      },
-      {
-        "name": "Yerry Mina",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Jhon Córdoba",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Luis Suárez",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Juan Fernando Quintero",
-        "goals": 3,
-        "pens": 0
-      }
-    ],
-    "total_goals": 77,
-    "by_minute": {
-      "0-15": 0.104,
-      "16-30": 0.078,
-      "31-45": 0.273,
-      "46-60": 0.169,
-      "61-75": 0.182,
-      "76-90": 0.195,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Bosnia and Herzegovina": {
-    "top_scorers": [
-      {
-        "name": "Edin Džeko",
-        "goals": 20,
-        "pens": 0
-      },
-      {
-        "name": "Ermedin Demirović",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Haris Tabaković",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Amar Dedić",
-        "goals": 1,
-        "pens": 0
-      },
-      {
-        "name": "Armin Gigović",
-        "goals": 1,
-        "pens": 0
-      },
-      {
-        "name": "Benjamin Tahirović",
-        "goals": 1,
-        "pens": 0
-      }
-    ],
-    "total_goals": 74,
-    "by_minute": {
-      "0-15": 0.162,
-      "16-30": 0.108,
-      "31-45": 0.122,
-      "46-60": 0.108,
-      "61-75": 0.257,
-      "76-90": 0.243,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "DR Congo": {
-    "top_scorers": [
-      {
-        "name": "Cédric Bakambu",
-        "goals": 7,
-        "pens": 1
-      },
-      {
-        "name": "Yoane Wissa",
-        "goals": 6,
-        "pens": 1
-      },
-      {
-        "name": "Chancel Mbemba",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Gaël Kakuta",
-        "goals": 3,
-        "pens": 1
-      },
-      {
-        "name": "Théo Bongonda",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Meschak Elia",
-        "goals": 3,
-        "pens": 0
-      }
-    ],
-    "total_goals": 46,
-    "by_minute": {
-      "0-15": 0.196,
-      "16-30": 0.152,
-      "31-45": 0.217,
-      "46-60": 0.043,
-      "61-75": 0.13,
-      "76-90": 0.239,
-      "90+": 0.022
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Belgium": {
-    "top_scorers": [
-      {
-        "name": "Romelu Lukaku",
-        "goals": 48,
-        "pens": 6
-      },
-      {
-        "name": "Kevin De Bruyne",
-        "goals": 20,
-        "pens": 3
-      },
-      {
-        "name": "Youri Tielemans",
-        "goals": 10,
-        "pens": 1
-      },
-      {
-        "name": "Leandro Trossard",
-        "goals": 8,
-        "pens": 0
-      },
-      {
-        "name": "Jérémy Doku",
-        "goals": 7,
-        "pens": 0
-      },
-      {
-        "name": "Thomas Meunier",
-        "goals": 5,
-        "pens": 0
-      }
-    ],
-    "total_goals": 189,
-    "by_minute": {
-      "0-15": 0.127,
-      "16-30": 0.153,
-      "31-45": 0.222,
-      "46-60": 0.175,
-      "61-75": 0.127,
-      "76-90": 0.196,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Czech Republic": {
-    "top_scorers": [
-      {
-        "name": "Patrik Schick",
-        "goals": 21,
-        "pens": 3
-      },
-      {
-        "name": "Tomáš Souček",
-        "goals": 12,
-        "pens": 2
-      },
-      {
-        "name": "Pavel Šulc",
-        "goals": 5,
-        "pens": 0
-      },
-      {
-        "name": "Ladislav Krejčí",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Tomáš Chorý",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Adam Hložek",
-        "goals": 3,
-        "pens": 0
-      }
-    ],
-    "total_goals": 93,
-    "by_minute": {
-      "0-15": 0.161,
-      "16-30": 0.161,
-      "31-45": 0.14,
-      "46-60": 0.215,
-      "61-75": 0.129,
-      "76-90": 0.183,
-      "90+": 0.011
     },
     "since": "2018",
     "squad": true
@@ -1379,93 +505,139 @@
     "since": "2018",
     "squad": true
   },
-  "Canada": {
+  "Norway": {
     "top_scorers": [
       {
-        "name": "Jonathan David",
-        "goals": 19,
-        "pens": 2
-      },
-      {
-        "name": "Cyle Larin",
-        "goals": 17,
-        "pens": 2
-      },
-      {
-        "name": "Tajon Buchanan",
-        "goals": 7,
-        "pens": 0
-      },
-      {
-        "name": "Alphonso Davies",
-        "goals": 6,
-        "pens": 1
-      },
-      {
-        "name": "Jonathan Osorio",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Stephen Eustáquio",
-        "goals": 3,
-        "pens": 0
-      }
-    ],
-    "total_goals": 99,
-    "by_minute": {
-      "0-15": 0.121,
-      "16-30": 0.182,
-      "31-45": 0.111,
-      "46-60": 0.152,
-      "61-75": 0.242,
-      "76-90": 0.182,
-      "90+": 0.01
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Turkey": {
-    "top_scorers": [
-      {
-        "name": "Kerem Aktürkoğlu",
-        "goals": 14,
-        "pens": 0
-      },
-      {
-        "name": "Hakan Çalhanoğlu",
-        "goals": 12,
+        "name": "Erling Haaland",
+        "goals": 46,
         "pens": 5
       },
       {
-        "name": "Burak Yılmaz",
-        "goals": 7,
-        "pens": 3
-      },
-      {
-        "name": "Merih Demiral",
-        "goals": 6,
+        "name": "Alexander Sørloth",
+        "goals": 21,
         "pens": 0
       },
       {
-        "name": "Arda Güler",
+        "name": "Antonio Nusa",
         "goals": 5,
         "pens": 0
       },
       {
-        "name": "Kaan Ayhan",
+        "name": "Thelo Aasgaard",
+        "goals": 5,
+        "pens": 1
+      },
+      {
+        "name": "Martin Ødegaard",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Kristian Thorstvedt",
+        "goals": 3,
+        "pens": 0
+      }
+    ],
+    "total_goals": 124,
+    "by_minute": {
+      "0-15": 0.137,
+      "16-30": 0.113,
+      "31-45": 0.226,
+      "46-60": 0.153,
+      "61-75": 0.194,
+      "76-90": 0.177,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "South Africa": {
+    "top_scorers": [
+      {
+        "name": "Evidence Makgopa",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Lyle Foster",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Oswin Appollis",
+        "goals": 4,
+        "pens": 1
+      },
+      {
+        "name": "Themba Zwane",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Khuliso Mudau",
+        "goals": 1,
+        "pens": 0
+      },
+      {
+        "name": "Thapelo Maseko",
+        "goals": 1,
+        "pens": 0
+      }
+    ],
+    "total_goals": 35,
+    "by_minute": {
+      "0-15": 0.171,
+      "16-30": 0.143,
+      "31-45": 0.086,
+      "46-60": 0.114,
+      "61-75": 0.2,
+      "76-90": 0.286,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Uzbekistan": {
+    "top_scorers": [
+      {
+        "name": "Eldor Shomurodov",
+        "goals": 16,
+        "pens": 0
+      },
+      {
+        "name": "Abbosbek Fayzullaev",
+        "goals": 6,
+        "pens": 0
+      },
+      {
+        "name": "Jaloliddin Masharipov",
+        "goals": 5,
+        "pens": 1
+      },
+      {
+        "name": "Igor Sergeev",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Otabek Shukurov",
+        "goals": 4,
+        "pens": 2
+      },
+      {
+        "name": "Oston Urunov",
         "goals": 4,
         "pens": 0
       }
     ],
-    "total_goals": 128,
+    "total_goals": 58,
     "by_minute": {
-      "0-15": 0.109,
-      "16-30": 0.117,
-      "31-45": 0.164,
-      "46-60": 0.195,
-      "61-75": 0.133,
-      "76-90": 0.281,
+      "0-15": 0.069,
+      "16-30": 0.224,
+      "31-45": 0.207,
+      "46-60": 0.172,
+      "61-75": 0.138,
+      "76-90": 0.19,
       "90+": 0.0
     },
     "since": "2018",
@@ -1517,48 +689,416 @@
     "since": "2018",
     "squad": true
   },
-  "Mexico": {
+  "England": {
     "top_scorers": [
       {
-        "name": "Raúl Jiménez",
-        "goals": 11,
-        "pens": 4
+        "name": "Harry Kane",
+        "goals": 61,
+        "pens": 21
       },
       {
-        "name": "Orbelín Pineda",
-        "goals": 6,
+        "name": "Marcus Rashford",
+        "goals": 13,
         "pens": 3
       },
       {
-        "name": "Edson Álvarez",
+        "name": "Bukayo Saka",
+        "goals": 12,
+        "pens": 0
+      },
+      {
+        "name": "Declan Rice",
+        "goals": 6,
+        "pens": 0
+      },
+      {
+        "name": "Jude Bellingham",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "John Stones",
+        "goals": 3,
+        "pens": 0
+      }
+    ],
+    "total_goals": 187,
+    "by_minute": {
+      "0-15": 0.096,
+      "16-30": 0.16,
+      "31-45": 0.219,
+      "46-60": 0.134,
+      "61-75": 0.155,
+      "76-90": 0.225,
+      "90+": 0.011
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "United States": {
+    "top_scorers": [
+      {
+        "name": "Christian Pulisic",
+        "goals": 10,
+        "pens": 2
+      },
+      {
+        "name": "Weston McKennie",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Brenden Aaronson",
         "goals": 3,
         "pens": 0
       },
       {
-        "name": "Luis Chávez",
+        "name": "Ricardo Pepi",
         "goals": 3,
         "pens": 0
       },
       {
-        "name": "César Montes",
+        "name": "Malik Tillman",
         "goals": 3,
         "pens": 0
       },
       {
-        "name": "Roberto Alvarado",
+        "name": "Miles Robinson",
         "goals": 2,
         "pens": 0
       }
     ],
-    "total_goals": 69,
+    "total_goals": 79,
     "by_minute": {
-      "0-15": 0.043,
-      "16-30": 0.174,
-      "31-45": 0.174,
+      "0-15": 0.177,
+      "16-30": 0.127,
+      "31-45": 0.139,
+      "46-60": 0.139,
+      "61-75": 0.165,
+      "76-90": 0.228,
+      "90+": 0.025
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Switzerland": {
+    "top_scorers": [
+      {
+        "name": "Breel Embolo",
+        "goals": 15,
+        "pens": 0
+      },
+      {
+        "name": "Remo Freuler",
+        "goals": 10,
+        "pens": 0
+      },
+      {
+        "name": "Zeki Amdouni",
+        "goals": 9,
+        "pens": 1
+      },
+      {
+        "name": "Granit Xhaka",
+        "goals": 7,
+        "pens": 2
+      },
+      {
+        "name": "Ruben Vargas",
+        "goals": 6,
+        "pens": 0
+      },
+      {
+        "name": "Cedric Itten",
+        "goals": 5,
+        "pens": 0
+      }
+    ],
+    "total_goals": 128,
+    "by_minute": {
+      "0-15": 0.125,
+      "16-30": 0.164,
+      "31-45": 0.195,
       "46-60": 0.188,
-      "61-75": 0.145,
-      "76-90": 0.261,
-      "90+": 0.014
+      "61-75": 0.125,
+      "76-90": 0.203,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Australia": {
+    "top_scorers": [
+      {
+        "name": "Harry Souttar",
+        "goals": 9,
+        "pens": 0
+      },
+      {
+        "name": "Jackson Irvine",
+        "goals": 9,
+        "pens": 0
+      },
+      {
+        "name": "Kusini Yengi",
+        "goals": 6,
+        "pens": 1
+      },
+      {
+        "name": "Mathew Leckie",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Awer Mabil",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Ajdin Hrustic",
+        "goals": 4,
+        "pens": 0
+      }
+    ],
+    "total_goals": 100,
+    "by_minute": {
+      "0-15": 0.15,
+      "16-30": 0.2,
+      "31-45": 0.19,
+      "46-60": 0.15,
+      "61-75": 0.11,
+      "76-90": 0.2,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Ivory Coast": {
+    "top_scorers": [
+      {
+        "name": "Franck Kessié",
+        "goals": 6,
+        "pens": 2
+      },
+      {
+        "name": "Seko Fofana",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Amad Diallo",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Nicolas Pépé",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Simon Adingra",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Evann Guessand",
+        "goals": 3,
+        "pens": 0
+      }
+    ],
+    "total_goals": 65,
+    "by_minute": {
+      "0-15": 0.123,
+      "16-30": 0.138,
+      "31-45": 0.169,
+      "46-60": 0.123,
+      "61-75": 0.138,
+      "76-90": 0.292,
+      "90+": 0.015
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Morocco": {
+    "top_scorers": [
+      {
+        "name": "Ayoub El Kaabi",
+        "goals": 12,
+        "pens": 0
+      },
+      {
+        "name": "Brahim Díaz",
+        "goals": 6,
+        "pens": 2
+      },
+      {
+        "name": "Achraf Hakimi",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Azzedine Ounahi",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Ismael Saibari",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Nayef Aguerd",
+        "goals": 2,
+        "pens": 0
+      }
+    ],
+    "total_goals": 78,
+    "by_minute": {
+      "0-15": 0.154,
+      "16-30": 0.192,
+      "31-45": 0.128,
+      "46-60": 0.141,
+      "61-75": 0.192,
+      "76-90": 0.192,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Ecuador": {
+    "top_scorers": [
+      {
+        "name": "Enner Valencia",
+        "goals": 14,
+        "pens": 5
+      },
+      {
+        "name": "Gonzalo Plata",
+        "goals": 6,
+        "pens": 0
+      },
+      {
+        "name": "Félix Torres",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Moisés Caicedo",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Pervis Estupiñán",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Ayrton Preciado",
+        "goals": 2,
+        "pens": 0
+      }
+    ],
+    "total_goals": 55,
+    "by_minute": {
+      "0-15": 0.127,
+      "16-30": 0.127,
+      "31-45": 0.273,
+      "46-60": 0.145,
+      "61-75": 0.109,
+      "76-90": 0.218,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Saudi Arabia": {
+    "top_scorers": [
+      {
+        "name": "Salem Al-Dawsari",
+        "goals": 13,
+        "pens": 3
+      },
+      {
+        "name": "Saleh Al-Shehri",
+        "goals": 13,
+        "pens": 3
+      },
+      {
+        "name": "Firas Al-Buraikan",
+        "goals": 9,
+        "pens": 1
+      },
+      {
+        "name": "Musab Al-Juwayr",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Hassan Kadesh",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Abdullah Al-Hamdan",
+        "goals": 1,
+        "pens": 0
+      }
+    ],
+    "total_goals": 74,
+    "by_minute": {
+      "0-15": 0.068,
+      "16-30": 0.189,
+      "31-45": 0.203,
+      "46-60": 0.189,
+      "61-75": 0.122,
+      "76-90": 0.23,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Paraguay": {
+    "top_scorers": [
+      {
+        "name": "Antonio Sanabria",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Julio Enciso",
+        "goals": 4,
+        "pens": 1
+      },
+      {
+        "name": "Miguel Almirón",
+        "goals": 3,
+        "pens": 1
+      },
+      {
+        "name": "Omar Alderete",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Júnior Alonso",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Gustavo Gómez",
+        "goals": 1,
+        "pens": 0
+      }
+    ],
+    "total_goals": 39,
+    "by_minute": {
+      "0-15": 0.128,
+      "16-30": 0.103,
+      "31-45": 0.103,
+      "46-60": 0.256,
+      "61-75": 0.231,
+      "76-90": 0.179,
+      "90+": 0.0
     },
     "since": "2018",
     "squad": true
@@ -1655,185 +1195,47 @@
     "since": "2018",
     "squad": true
   },
-  "Saudi Arabia": {
+  "Jordan": {
     "top_scorers": [
       {
-        "name": "Salem Al-Dawsari",
-        "goals": 13,
-        "pens": 3
-      },
-      {
-        "name": "Saleh Al-Shehri",
-        "goals": 13,
-        "pens": 3
-      },
-      {
-        "name": "Firas Al-Buraikan",
-        "goals": 9,
+        "name": "Musa Al-Taamari",
+        "goals": 11,
         "pens": 1
       },
       {
-        "name": "Musab Al-Juwayr",
+        "name": "Ali Olwan",
+        "goals": 9,
+        "pens": 3
+      },
+      {
+        "name": "Yazan Al-Arab",
         "goals": 3,
         "pens": 0
       },
       {
-        "name": "Hassan Kadesh",
+        "name": "Mahmoud Al-Mardi",
         "goals": 2,
         "pens": 0
       },
       {
-        "name": "Abdullah Al-Hamdan",
+        "name": "Noor Al-Rawabdeh",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Nizar Al-Rashdan",
         "goals": 1,
         "pens": 0
       }
     ],
-    "total_goals": 74,
+    "total_goals": 59,
     "by_minute": {
-      "0-15": 0.068,
-      "16-30": 0.189,
-      "31-45": 0.203,
-      "46-60": 0.189,
-      "61-75": 0.122,
-      "76-90": 0.23,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Spain": {
-    "top_scorers": [
-      {
-        "name": "Ferran Torres",
-        "goals": 21,
-        "pens": 1
-      },
-      {
-        "name": "Mikel Oyarzabal",
-        "goals": 18,
-        "pens": 3
-      },
-      {
-        "name": "Dani Olmo",
-        "goals": 10,
-        "pens": 0
-      },
-      {
-        "name": "Mikel Merino",
-        "goals": 10,
-        "pens": 0
-      },
-      {
-        "name": "Lamine Yamal",
-        "goals": 6,
-        "pens": 1
-      },
-      {
-        "name": "Fabián Ruiz",
-        "goals": 5,
-        "pens": 0
-      }
-    ],
-    "total_goals": 188,
-    "by_minute": {
-      "0-15": 0.138,
-      "16-30": 0.16,
-      "31-45": 0.165,
-      "46-60": 0.144,
-      "61-75": 0.17,
-      "76-90": 0.202,
-      "90+": 0.021
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "England": {
-    "top_scorers": [
-      {
-        "name": "Harry Kane",
-        "goals": 61,
-        "pens": 21
-      },
-      {
-        "name": "Marcus Rashford",
-        "goals": 13,
-        "pens": 3
-      },
-      {
-        "name": "Bukayo Saka",
-        "goals": 12,
-        "pens": 0
-      },
-      {
-        "name": "Declan Rice",
-        "goals": 6,
-        "pens": 0
-      },
-      {
-        "name": "Jude Bellingham",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "John Stones",
-        "goals": 3,
-        "pens": 0
-      }
-    ],
-    "total_goals": 187,
-    "by_minute": {
-      "0-15": 0.096,
-      "16-30": 0.16,
-      "31-45": 0.219,
-      "46-60": 0.134,
-      "61-75": 0.155,
-      "76-90": 0.225,
-      "90+": 0.011
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Japan": {
-    "top_scorers": [
-      {
-        "name": "Yuya Osako",
-        "goals": 15,
-        "pens": 3
-      },
-      {
-        "name": "Ayase Ueda",
-        "goals": 12,
-        "pens": 2
-      },
-      {
-        "name": "Ritsu Dōan",
-        "goals": 8,
-        "pens": 1
-      },
-      {
-        "name": "Daichi Kamada",
-        "goals": 8,
-        "pens": 0
-      },
-      {
-        "name": "Junya Ito",
-        "goals": 6,
-        "pens": 0
-      },
-      {
-        "name": "Takefusa Kubo",
-        "goals": 5,
-        "pens": 0
-      }
-    ],
-    "total_goals": 141,
-    "by_minute": {
-      "0-15": 0.106,
-      "16-30": 0.128,
-      "31-45": 0.191,
-      "46-60": 0.22,
-      "61-75": 0.128,
-      "76-90": 0.227,
+      "0-15": 0.153,
+      "16-30": 0.169,
+      "31-45": 0.169,
+      "46-60": 0.153,
+      "61-75": 0.169,
+      "76-90": 0.186,
       "90+": 0.0
     },
     "since": "2018",
@@ -1885,186 +1287,48 @@
     "since": "2018",
     "squad": true
   },
-  "Paraguay": {
+  "Scotland": {
     "top_scorers": [
       {
-        "name": "Antonio Sanabria",
-        "goals": 5,
+        "name": "John McGinn",
+        "goals": 18,
         "pens": 0
       },
       {
-        "name": "Julio Enciso",
-        "goals": 4,
+        "name": "Scott McTominay",
+        "goals": 14,
         "pens": 1
       },
       {
-        "name": "Miguel Almirón",
-        "goals": 3,
+        "name": "Lyndon Dykes",
+        "goals": 10,
         "pens": 1
       },
       {
-        "name": "Omar Alderete",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Júnior Alonso",
-        "goals": 2,
-        "pens": 0
-      },
-      {
-        "name": "Gustavo Gómez",
-        "goals": 1,
-        "pens": 0
-      }
-    ],
-    "total_goals": 39,
-    "by_minute": {
-      "0-15": 0.128,
-      "16-30": 0.103,
-      "31-45": 0.103,
-      "46-60": 0.256,
-      "61-75": 0.231,
-      "76-90": 0.179,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Iran": {
-    "top_scorers": [
-      {
-        "name": "Mehdi Taremi",
-        "goals": 25,
-        "pens": 4
-      },
-      {
-        "name": "Alireza Jahanbakhsh",
+        "name": "Ryan Christie",
         "goals": 8,
         "pens": 3
       },
       {
-        "name": "Mohammad Mohebi",
-        "goals": 8,
+        "name": "Ché Adams",
+        "goals": 4,
         "pens": 0
       },
       {
-        "name": "Mehdi Ghayedi",
-        "goals": 6,
-        "pens": 0
-      },
-      {
-        "name": "Hossein Kanaanizadegan",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Ramin Rezaeian",
+        "name": "Kenny McLean",
         "goals": 3,
         "pens": 0
       }
     ],
-    "total_goals": 110,
+    "total_goals": 98,
     "by_minute": {
-      "0-15": 0.127,
-      "16-30": 0.118,
-      "31-45": 0.218,
-      "46-60": 0.155,
-      "61-75": 0.136,
-      "76-90": 0.245,
+      "0-15": 0.184,
+      "16-30": 0.092,
+      "31-45": 0.133,
+      "46-60": 0.184,
+      "61-75": 0.153,
+      "76-90": 0.255,
       "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "Uzbekistan": {
-    "top_scorers": [
-      {
-        "name": "Eldor Shomurodov",
-        "goals": 16,
-        "pens": 0
-      },
-      {
-        "name": "Abbosbek Fayzullaev",
-        "goals": 6,
-        "pens": 0
-      },
-      {
-        "name": "Jaloliddin Masharipov",
-        "goals": 5,
-        "pens": 1
-      },
-      {
-        "name": "Igor Sergeev",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Otabek Shukurov",
-        "goals": 4,
-        "pens": 2
-      },
-      {
-        "name": "Oston Urunov",
-        "goals": 4,
-        "pens": 0
-      }
-    ],
-    "total_goals": 58,
-    "by_minute": {
-      "0-15": 0.069,
-      "16-30": 0.224,
-      "31-45": 0.207,
-      "46-60": 0.172,
-      "61-75": 0.138,
-      "76-90": 0.19,
-      "90+": 0.0
-    },
-    "since": "2018",
-    "squad": true
-  },
-  "United States": {
-    "top_scorers": [
-      {
-        "name": "Christian Pulisic",
-        "goals": 10,
-        "pens": 2
-      },
-      {
-        "name": "Weston McKennie",
-        "goals": 4,
-        "pens": 0
-      },
-      {
-        "name": "Brenden Aaronson",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Ricardo Pepi",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Malik Tillman",
-        "goals": 3,
-        "pens": 0
-      },
-      {
-        "name": "Miles Robinson",
-        "goals": 2,
-        "pens": 0
-      }
-    ],
-    "total_goals": 79,
-    "by_minute": {
-      "0-15": 0.177,
-      "16-30": 0.127,
-      "31-45": 0.139,
-      "46-60": 0.139,
-      "61-75": 0.165,
-      "76-90": 0.228,
-      "90+": 0.025
     },
     "since": "2018",
     "squad": true
@@ -2115,6 +1379,190 @@
     "since": "2018",
     "squad": true
   },
+  "Egypt": {
+    "top_scorers": [
+      {
+        "name": "Mohamed Salah",
+        "goals": 20,
+        "pens": 5
+      },
+      {
+        "name": "Omar Marmoush",
+        "goals": 5,
+        "pens": 1
+      },
+      {
+        "name": "Mohamed Abdelmonem",
+        "goals": 1,
+        "pens": 0
+      },
+      {
+        "name": "Ibrahim Adel",
+        "goals": 1,
+        "pens": 0
+      },
+      {
+        "name": "Marwan Attia",
+        "goals": 1,
+        "pens": 0
+      },
+      {
+        "name": "Yasser Ibrahim",
+        "goals": 1,
+        "pens": 0
+      }
+    ],
+    "total_goals": 56,
+    "by_minute": {
+      "0-15": 0.161,
+      "16-30": 0.089,
+      "31-45": 0.286,
+      "46-60": 0.107,
+      "61-75": 0.196,
+      "76-90": 0.107,
+      "90+": 0.054
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Argentina": {
+    "top_scorers": [
+      {
+        "name": "Lionel Messi",
+        "goals": 29,
+        "pens": 8
+      },
+      {
+        "name": "Lautaro Martínez",
+        "goals": 22,
+        "pens": 0
+      },
+      {
+        "name": "Julián Álvarez",
+        "goals": 7,
+        "pens": 0
+      },
+      {
+        "name": "Nicolás González",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Julián Alvarez",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Enzo Fernández",
+        "goals": 3,
+        "pens": 0
+      }
+    ],
+    "total_goals": 110,
+    "by_minute": {
+      "0-15": 0.182,
+      "16-30": 0.118,
+      "31-45": 0.255,
+      "46-60": 0.091,
+      "61-75": 0.127,
+      "76-90": 0.209,
+      "90+": 0.018
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Curacao": {
+    "top_scorers": [
+      {
+        "name": "Juninho Bacuna",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Kenji Gorré",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Gervane Kastaneer",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Leandro Bacuna",
+        "goals": 4,
+        "pens": 1
+      },
+      {
+        "name": "Jeremy Antonisse",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Tahith Chong",
+        "goals": 2,
+        "pens": 0
+      }
+    ],
+    "total_goals": 47,
+    "by_minute": {
+      "0-15": 0.213,
+      "16-30": 0.149,
+      "31-45": 0.128,
+      "46-60": 0.128,
+      "61-75": 0.128,
+      "76-90": 0.255,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "South Korea": {
+    "top_scorers": [
+      {
+        "name": "Son Heung-min",
+        "goals": 22,
+        "pens": 7
+      },
+      {
+        "name": "Hwang Hee-chan",
+        "goals": 10,
+        "pens": 2
+      },
+      {
+        "name": "Lee Kang-in",
+        "goals": 8,
+        "pens": 0
+      },
+      {
+        "name": "Lee Jae-sung",
+        "goals": 6,
+        "pens": 0
+      },
+      {
+        "name": "Cho Gue-sung",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Oh Hyeon-gyu",
+        "goals": 4,
+        "pens": 0
+      }
+    ],
+    "total_goals": 97,
+    "by_minute": {
+      "0-15": 0.113,
+      "16-30": 0.103,
+      "31-45": 0.165,
+      "46-60": 0.175,
+      "61-75": 0.186,
+      "76-90": 0.237,
+      "90+": 0.021
+    },
+    "since": "2018",
+    "squad": true
+  },
   "Sweden": {
     "top_scorers": [
       {
@@ -2161,48 +1609,600 @@
     "since": "2018",
     "squad": true
   },
-  "Ecuador": {
+  "Croatia": {
     "top_scorers": [
       {
-        "name": "Enner Valencia",
+        "name": "Andrej Kramarić",
+        "goals": 23,
+        "pens": 2
+      },
+      {
+        "name": "Ivan Perišić",
+        "goals": 17,
+        "pens": 1
+      },
+      {
+        "name": "Luka Modrić",
         "goals": 14,
+        "pens": 6
+      },
+      {
+        "name": "Nikola Vlašić",
+        "goals": 9,
+        "pens": 0
+      },
+      {
+        "name": "Mario Pašalić",
+        "goals": 9,
+        "pens": 0
+      },
+      {
+        "name": "Mateo Kovačić",
+        "goals": 4,
+        "pens": 0
+      }
+    ],
+    "total_goals": 136,
+    "by_minute": {
+      "0-15": 0.096,
+      "16-30": 0.132,
+      "31-45": 0.162,
+      "46-60": 0.147,
+      "61-75": 0.228,
+      "76-90": 0.199,
+      "90+": 0.037
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Turkey": {
+    "top_scorers": [
+      {
+        "name": "Kerem Aktürkoğlu",
+        "goals": 14,
+        "pens": 0
+      },
+      {
+        "name": "Hakan Çalhanoğlu",
+        "goals": 12,
         "pens": 5
       },
       {
-        "name": "Gonzalo Plata",
+        "name": "Burak Yılmaz",
+        "goals": 7,
+        "pens": 3
+      },
+      {
+        "name": "Merih Demiral",
         "goals": 6,
         "pens": 0
       },
       {
-        "name": "Félix Torres",
+        "name": "Arda Güler",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Kaan Ayhan",
+        "goals": 4,
+        "pens": 0
+      }
+    ],
+    "total_goals": 128,
+    "by_minute": {
+      "0-15": 0.109,
+      "16-30": 0.117,
+      "31-45": 0.164,
+      "46-60": 0.195,
+      "61-75": 0.133,
+      "76-90": 0.281,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Japan": {
+    "top_scorers": [
+      {
+        "name": "Yuya Osako",
+        "goals": 15,
+        "pens": 3
+      },
+      {
+        "name": "Ayase Ueda",
+        "goals": 12,
+        "pens": 2
+      },
+      {
+        "name": "Ritsu Dōan",
+        "goals": 8,
+        "pens": 1
+      },
+      {
+        "name": "Daichi Kamada",
+        "goals": 8,
+        "pens": 0
+      },
+      {
+        "name": "Junya Ito",
+        "goals": 6,
+        "pens": 0
+      },
+      {
+        "name": "Takefusa Kubo",
+        "goals": 5,
+        "pens": 0
+      }
+    ],
+    "total_goals": 141,
+    "by_minute": {
+      "0-15": 0.106,
+      "16-30": 0.128,
+      "31-45": 0.191,
+      "46-60": 0.22,
+      "61-75": 0.128,
+      "76-90": 0.227,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Panama": {
+    "top_scorers": [
+      {
+        "name": "Ismael Díaz",
+        "goals": 12,
+        "pens": 2
+      },
+      {
+        "name": "Cecilio Waterman",
+        "goals": 9,
+        "pens": 0
+      },
+      {
+        "name": "José Fajardo",
+        "goals": 8,
+        "pens": 0
+      },
+      {
+        "name": "José Luis Rodríguez",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Yoel Bárcenas",
         "goals": 4,
         "pens": 0
       },
       {
-        "name": "Moisés Caicedo",
+        "name": "César Yanis",
+        "goals": 4,
+        "pens": 0
+      }
+    ],
+    "total_goals": 96,
+    "by_minute": {
+      "0-15": 0.094,
+      "16-30": 0.167,
+      "31-45": 0.115,
+      "46-60": 0.188,
+      "61-75": 0.156,
+      "76-90": 0.271,
+      "90+": 0.01
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Colombia": {
+    "top_scorers": [
+      {
+        "name": "Luis Díaz",
+        "goals": 16,
+        "pens": 1
+      },
+      {
+        "name": "James Rodríguez",
+        "goals": 6,
+        "pens": 4
+      },
+      {
+        "name": "Yerry Mina",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Jhon Córdoba",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Luis Suárez",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Juan Fernando Quintero",
+        "goals": 3,
+        "pens": 0
+      }
+    ],
+    "total_goals": 77,
+    "by_minute": {
+      "0-15": 0.104,
+      "16-30": 0.078,
+      "31-45": 0.273,
+      "46-60": 0.169,
+      "61-75": 0.182,
+      "76-90": 0.195,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Belgium": {
+    "top_scorers": [
+      {
+        "name": "Romelu Lukaku",
+        "goals": 48,
+        "pens": 6
+      },
+      {
+        "name": "Kevin De Bruyne",
+        "goals": 20,
+        "pens": 3
+      },
+      {
+        "name": "Youri Tielemans",
+        "goals": 10,
+        "pens": 1
+      },
+      {
+        "name": "Leandro Trossard",
+        "goals": 8,
+        "pens": 0
+      },
+      {
+        "name": "Jérémy Doku",
+        "goals": 7,
+        "pens": 0
+      },
+      {
+        "name": "Thomas Meunier",
+        "goals": 5,
+        "pens": 0
+      }
+    ],
+    "total_goals": 189,
+    "by_minute": {
+      "0-15": 0.127,
+      "16-30": 0.153,
+      "31-45": 0.222,
+      "46-60": 0.175,
+      "61-75": 0.127,
+      "76-90": 0.196,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Haiti": {
+    "top_scorers": [
+      {
+        "name": "Duckens Nazon",
+        "goals": 13,
+        "pens": 2
+      },
+      {
+        "name": "Frantzdy Pierrot",
+        "goals": 10,
+        "pens": 0
+      },
+      {
+        "name": "Danley Jean Jacques",
         "goals": 3,
         "pens": 0
       },
       {
-        "name": "Pervis Estupiñán",
+        "name": "Ricardo Adé",
         "goals": 2,
         "pens": 0
       },
       {
-        "name": "Ayrton Preciado",
+        "name": "Louicius Don Deedson",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Ruben Providence",
         "goals": 2,
         "pens": 0
       }
     ],
-    "total_goals": 55,
+    "total_goals": 50,
     "by_minute": {
-      "0-15": 0.127,
-      "16-30": 0.127,
-      "31-45": 0.273,
-      "46-60": 0.145,
-      "61-75": 0.109,
-      "76-90": 0.218,
+      "0-15": 0.08,
+      "16-30": 0.12,
+      "31-45": 0.18,
+      "46-60": 0.2,
+      "61-75": 0.16,
+      "76-90": 0.26,
       "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Germany": {
+    "top_scorers": [
+      {
+        "name": "Kai Havertz",
+        "goals": 14,
+        "pens": 3
+      },
+      {
+        "name": "Leroy Sané",
+        "goals": 12,
+        "pens": 0
+      },
+      {
+        "name": "Leon Goretzka",
+        "goals": 8,
+        "pens": 0
+      },
+      {
+        "name": "Jamal Musiala",
+        "goals": 7,
+        "pens": 0
+      },
+      {
+        "name": "Florian Wirtz",
+        "goals": 7,
+        "pens": 0
+      },
+      {
+        "name": "Joshua Kimmich",
+        "goals": 6,
+        "pens": 2
+      }
+    ],
+    "total_goals": 151,
+    "by_minute": {
+      "0-15": 0.139,
+      "16-30": 0.139,
+      "31-45": 0.139,
+      "46-60": 0.219,
+      "61-75": 0.172,
+      "76-90": 0.192,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Czech Republic": {
+    "top_scorers": [
+      {
+        "name": "Patrik Schick",
+        "goals": 21,
+        "pens": 3
+      },
+      {
+        "name": "Tomáš Souček",
+        "goals": 12,
+        "pens": 2
+      },
+      {
+        "name": "Pavel Šulc",
+        "goals": 5,
+        "pens": 0
+      },
+      {
+        "name": "Ladislav Krejčí",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Tomáš Chorý",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Adam Hložek",
+        "goals": 3,
+        "pens": 0
+      }
+    ],
+    "total_goals": 93,
+    "by_minute": {
+      "0-15": 0.161,
+      "16-30": 0.161,
+      "31-45": 0.14,
+      "46-60": 0.215,
+      "61-75": 0.129,
+      "76-90": 0.183,
+      "90+": 0.011
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Iraq": {
+    "top_scorers": [
+      {
+        "name": "Aymen Hussein",
+        "goals": 18,
+        "pens": 3
+      },
+      {
+        "name": "Mohanad Ali",
+        "goals": 11,
+        "pens": 0
+      },
+      {
+        "name": "Ali Adnan Kadhim",
+        "goals": 3,
+        "pens": 2
+      },
+      {
+        "name": "Ibrahim Bayesh",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Amir Al-Ammari",
+        "goals": 3,
+        "pens": 2
+      },
+      {
+        "name": "Ali Al-Hamadi",
+        "goals": 3,
+        "pens": 0
+      }
+    ],
+    "total_goals": 65,
+    "by_minute": {
+      "0-15": 0.138,
+      "16-30": 0.108,
+      "31-45": 0.169,
+      "46-60": 0.123,
+      "61-75": 0.123,
+      "76-90": 0.338,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Mexico": {
+    "top_scorers": [
+      {
+        "name": "Raúl Jiménez",
+        "goals": 11,
+        "pens": 4
+      },
+      {
+        "name": "Orbelín Pineda",
+        "goals": 6,
+        "pens": 3
+      },
+      {
+        "name": "Edson Álvarez",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Luis Chávez",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "César Montes",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Roberto Alvarado",
+        "goals": 2,
+        "pens": 0
+      }
+    ],
+    "total_goals": 69,
+    "by_minute": {
+      "0-15": 0.043,
+      "16-30": 0.174,
+      "31-45": 0.174,
+      "46-60": 0.188,
+      "61-75": 0.145,
+      "76-90": 0.261,
+      "90+": 0.014
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Bosnia and Herzegovina": {
+    "top_scorers": [
+      {
+        "name": "Edin Džeko",
+        "goals": 20,
+        "pens": 0
+      },
+      {
+        "name": "Ermedin Demirović",
+        "goals": 4,
+        "pens": 0
+      },
+      {
+        "name": "Haris Tabaković",
+        "goals": 3,
+        "pens": 0
+      },
+      {
+        "name": "Amar Dedić",
+        "goals": 1,
+        "pens": 0
+      },
+      {
+        "name": "Armin Gigović",
+        "goals": 1,
+        "pens": 0
+      },
+      {
+        "name": "Benjamin Tahirović",
+        "goals": 1,
+        "pens": 0
+      }
+    ],
+    "total_goals": 74,
+    "by_minute": {
+      "0-15": 0.162,
+      "16-30": 0.108,
+      "31-45": 0.122,
+      "46-60": 0.108,
+      "61-75": 0.257,
+      "76-90": 0.243,
+      "90+": 0.0
+    },
+    "since": "2018",
+    "squad": true
+  },
+  "Algeria": {
+    "top_scorers": [
+      {
+        "name": "Riyad Mahrez",
+        "goals": 12,
+        "pens": 2
+      },
+      {
+        "name": "Mohamed Amoura",
+        "goals": 8,
+        "pens": 2
+      },
+      {
+        "name": "Ramiz Zerrouki",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Aïssa Mandi",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Farès Chaïbi",
+        "goals": 2,
+        "pens": 0
+      },
+      {
+        "name": "Mohamed El Amine Amoura",
+        "goals": 2,
+        "pens": 0
+      }
+    ],
+    "total_goals": 71,
+    "by_minute": {
+      "0-15": 0.07,
+      "16-30": 0.225,
+      "31-45": 0.197,
+      "46-60": 0.169,
+      "61-75": 0.127,
+      "76-90": 0.183,
+      "90+": 0.028
     },
     "since": "2018",
     "squad": true

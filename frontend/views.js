@@ -405,26 +405,86 @@ VIEWS["bracket"] = async (view) => {
     <h1><span class="idx">03</span>${t("bracket.title")}</h1>
     <p>${t("bracket.desc")}</p></div>
     <div id="brk"><div class="boot-load">${t("bracket.building")}</div></div></div>`;
-  const b = await getBracket();
-  const groupsHTML = Object.keys(b.groups).sort().map((g) => {
-    const rows = b.groups[g].map((r, i) => `<div class="gr ${i < 2 ? "adv" : ""}">
+  const b = await getBracket() || {};
+  const groups = b.groups || {};
+  const thirds = b.thirds || [];
+  const knockout = b.knockout || [];
+
+  const groupsHTML = Object.keys(groups).sort().map((g) => {
+    const rows = (groups[g] || []).map((r, i) => `<div class="gr ${i < 2 ? "adv" : ""}">
       <span class="rk">${i + 1}</span><span>${r.team}</span><span class="gd">${r.gd > 0 ? "+" : ""}${r.gd}</span><span class="pt">${r.pts}</span></div>`).join("");
     return `<div class="gtbl"><h4>${g}</h4>${rows}</div>`;
   }).join("");
   const rounds = ["R32", "R16", "QF", "SF", "FINAL"];
   const colHTML = rounds.map((code) => {
-    const ms = b.knockout.filter((m) => m.round === code);
+    const ms = knockout.filter((m) => m.round === code);
     return `<div class="bcol"><h4>${t("round." + code)}</h4>${ms.map(bmatch).join("")}</div>`;
   }).join("");
+
+  const thirdsHTML = `
+    <div class="thirds-card card">
+      <div class="card-h">
+        <h3>${LANG === "en" ? "3rd Placed Standings" : "Classifica 3° Classificate"}</h3>
+        <span class="legend">${LANG === "en" ? "top 8 qualify" : "le prime 8 si qualificano"}</span>
+      </div>
+      <table class="metrics thirds-tbl">
+        <thead>
+          <tr>
+            <th>Pos</th>
+            <th>${LANG === "en" ? "Grp" : "Gir"}</th>
+            <th style="text-align:left">${LANG === "en" ? "Team" : "Squadra"}</th>
+            <th>Pt</th>
+            <th>DR</th>
+            <th>GF</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${thirds.map((t, idx) => `
+            <tr class="${t.qualified ? 'qualified-row' : 'eliminated-row'}">
+              <td>${String(idx + 1).padStart(2, "0")}</td>
+              <td style="font-family:var(--mono);text-align:center">${t.group}</td>
+              <td class="team-cell" style="text-align:left">${flag(t.team)} ${t.team}</td>
+              <td><b>${t.pts}</b></td>
+              <td>${t.gd > 0 ? '+' + t.gd : t.gd}</td>
+              <td>${t.gf}</td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
+    </div>`;
+
   $("#brk").innerHTML = `
     <h3 class="sub-h">${t("bracket.groupsProj")}</h3>
-    <div class="groups-tables">${groupsHTML}</div>
+    <div class="groups-layout">
+      <div class="groups-tables">${groupsHTML}</div>
+      ${thirdsHTML}
+    </div>
     <h3 class="sub-h">${t("bracket.koTitle")}</h3>
     <div class="bracket-scroll"><div class="bracket">${colHTML}</div></div>`;
 };
 function bmatch(m) {
-  const row = (team, win, p) => `<div class="brow ${win ? "win" : ""}"><span class="nm">${team ? flag(team) + " " : ""}${team ?? "—"}</span><span class="od">${p != null ? pct(p) + "%" : ""}</span></div>`;
-  return `<div class="bmatch">${row(m.home, m.winner === m.home, m.prob_home)}${row(m.away, m.winner === m.away, m.prob_away)}</div>`;
+  const isDraw = m.home_score != null && m.home_score === m.away_score;
+  const shootoutStr = (isDraw && m.shootout_score && m.shootout_winner)
+    ? `<div class="dcr-label">(${m.shootout_score[0]}-${m.shootout_score[1]} d.c.r. ${m.shootout_winner})</div>`
+    : "";
+
+  const row = (team, isHome, win, p) => {
+    const scoreVal = isHome ? m.home_score : m.away_score;
+    const hasScore = scoreVal != null;
+    return `
+      <div class="brow ${win ? "win" : ""}">
+        <span class="nm">${team ? flag(team) + " " : ""}${team ?? "—"}</span>
+        <span class="sc-val">${hasScore ? scoreVal : ""}</span>
+        <span class="od">${p != null ? pct(p) + "%" : ""}</span>
+      </div>`;
+  };
+
+  return `
+    <div class="bmatch">
+      ${row(m.home, true, m.winner === m.home, m.prob_home)}
+      ${row(m.away, false, m.winner === m.away, m.prob_away)}
+      ${shootoutStr}
+    </div>`;
 }
 
 /* ============ LIVE ============ */

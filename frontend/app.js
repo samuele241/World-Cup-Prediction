@@ -177,7 +177,10 @@ async function loadCore() {
   state.names = Object.keys(tour.teams); state.fixtures = tour.initial_matches;
   state.metrics = metrics;
 }
-const getBracket = async () => (state.bracket ??= await getJSON(`${API}/bracket`));
+const getBracket = async () => {
+  state.bracket = await getJSON(`${API}/bracket`);
+  return state.bracket;
+};
 const getScorers = async () => (state.scorers ??= await getJSON(`${API}/scorers`));
 const getOddsChampion = async () => (state.oddsChamp ??= await getJSON(`${API}/odds/champion`));
 const getLive = () => getJSON(`${API}/live`); // always fresh

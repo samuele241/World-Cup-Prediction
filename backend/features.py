@@ -10,6 +10,60 @@ from datetime import date as Date
 import pandas as pd
 
 from .data_loader import iter_matches
+from .wc_config import TEAMS_INFO
+
+HISTORICAL_CONFS = {
+    # UEFA
+    "Germany": "UEFA", "France": "UEFA", "Spain": "UEFA", "England": "UEFA",
+    "Portugal": "UEFA", "Italy": "UEFA", "Netherlands": "UEFA", "Belgium": "UEFA",
+    "Croatia": "UEFA", "Denmark": "UEFA", "Switzerland": "UEFA", "Austria": "UEFA",
+    "Sweden": "UEFA", "Norway": "UEFA", "Poland": "UEFA", "Ukraine": "UEFA",
+    "Scotland": "UEFA", "Wales": "UEFA", "Northern Ireland": "UEFA", "Ireland": "UEFA",
+    "Czech Republic": "UEFA", "Czechia": "UEFA", "Slovakia": "UEFA", "Hungary": "UEFA",
+    "Romania": "UEFA", "Bulgaria": "UEFA", "Greece": "UEFA", "Turkey": "UEFA",
+    "Russia": "UEFA", "Soviet Union": "UEFA", "Yugoslavia": "UEFA", "Czechoslovakia": "UEFA",
+    "Serbia": "UEFA", "Slovenia": "UEFA", "Bosnia and Herzegovina": "UEFA",
+    "Montenegro": "UEFA", "North Macedonia": "UEFA", "Albania": "UEFA", "Iceland": "UEFA",
+    "Finland": "UEFA", "Georgia": "UEFA", "Israel": "UEFA",
+    # CONMEBOL
+    "Brazil": "CONMEBOL", "Argentina": "CONMEBOL", "Uruguay": "CONMEBOL",
+    "Colombia": "CONMEBOL", "Paraguay": "CONMEBOL", "Ecuador": "CONMEBOL",
+    "Chile": "CONMEBOL", "Peru": "CONMEBOL", "Bolivia": "CONMEBOL", "Venezuela": "CONMEBOL",
+    # CONCACAF
+    "United States": "CONCACAF", "Mexico": "CONCACAF", "Canada": "CONCACAF",
+    "Costa Rica": "CONCACAF", "Panama": "CONCACAF", "Honduras": "CONCACAF",
+    "Jamaica": "CONCACAF", "El Salvador": "CONCACAF", "Haiti": "CONCACAF",
+    "Trinidad and Tobago": "CONCACAF", "Cuba": "CONCACAF", "Curacao": "CONCACAF",
+    "Martinique": "CONCACAF", "Guadeloupe": "CONCACAF", "Grenada": "CONCACAF",
+    "Guatemala": "CONCACAF",
+    # CAF
+    "Senegal": "CAF", "Morocco": "CAF", "Algeria": "CAF", "Tunisia": "CAF",
+    "Egypt": "CAF", "Nigeria": "CAF", "Cameroon": "CAF", "Ghana": "CAF",
+    "Ivory Coast": "CAF", "DR Congo": "CAF", "Congo": "CAF", "South Africa": "CAF",
+    "Cape Verde": "CAF", "Mali": "CAF", "Burkina Faso": "CAF", "Guinea": "CAF",
+    "Zambia": "CAF", "Angola": "CAF", "Gabon": "CAF", "Togo": "CAF",
+    # AFC
+    "Japan": "AFC", "South Korea": "AFC", "Iran": "AFC", "Saudi Arabia": "AFC",
+    "Australia": "AFC", "Qatar": "AFC", "Iraq": "AFC", "Uzbekistan": "AFC",
+    "Jordan": "AFC", "United Arab Emirates": "AFC", "Oman": "AFC", "Syria": "AFC",
+    "China": "AFC", "Bahrain": "AFC", "Kuwait": "AFC", "Vietnam": "AFC",
+    "Thailand": "AFC", "North Korea": "AFC",
+    # OFC
+    "New Zealand": "OFC", "Fiji": "OFC", "Solomon Islands": "OFC", "Tahiti": "OFC",
+    "New Caledonia": "OFC", "Vanuatu": "OFC", "Samoa": "OFC", "Tonga": "OFC"
+}
+
+CONFS_ORDER = ["AFC", "CAF", "CONCACAF", "CONMEBOL", "OFC", "UEFA", "OTHER"]
+
+def get_confederation(team_name: str) -> str:
+    for info in TEAMS_INFO.values():
+        if info[0] == team_name:
+            return info[2]
+    return HISTORICAL_CONFS.get(team_name, "OTHER")
+
+def get_conf_onehot(team_name: str) -> dict[str, float]:
+    conf = get_confederation(team_name)
+    return {c: 1.0 if c == conf else 0.0 for c in CONFS_ORDER}
 
 BASE_ELO = 1500.0
 HOME_ADV_ELO = 100.0  # effective Elo bonus for playing at home (non-neutral)
@@ -21,7 +75,7 @@ FEATURE_COLS = [
     "elo_diff", "elo_home", "elo_away", "home_field", "importance",
     "form_h_gf", "form_h_ga", "form_a_gf", "form_a_ga",
     "form_h_opp", "form_a_opp", "ppg_h", "ppg_a", "rest_h", "rest_a",
-]
+] + [f"home_conf_{c}" for c in CONFS_ORDER] + [f"away_conf_{c}" for c in CONFS_ORDER]
 
 
 def match_k(tournament: str) -> int:
@@ -98,7 +152,9 @@ def build(min_date: str | None = None):
             fa_gf, fa_ga, fa_opp, ppg_a = _form_features(sa)
             rest_h = min((d - sh.last_date).days, 30) if sh.last_date else 30
             rest_a = min((d - sa.last_date).days, 30) if sa.last_date else 30
-            rows.append({
+            conf_h = get_conf_onehot(h)
+            conf_a = get_conf_onehot(a)
+            row_data = {
                 "date": m["date"], "home": h, "away": a,
                 "elo_diff": eff_home - sa.elo,
                 "elo_home": sh.elo, "elo_away": sa.elo,
@@ -110,7 +166,12 @@ def build(min_date: str | None = None):
                 "ppg_h": ppg_h, "ppg_a": ppg_a,
                 "rest_h": rest_h, "rest_a": rest_a,
                 "hg": m["hg"], "ag": m["ag"],
-            })
+            }
+            for c in CONFS_ORDER:
+                row_data[f"home_conf_{c}"] = conf_h[c]
+            for c in CONFS_ORDER:
+                row_data[f"away_conf_{c}"] = conf_a[c]
+            rows.append(row_data)
 
         # --- state update with realized result ---
         hg, ag = m["hg"], m["ag"]
