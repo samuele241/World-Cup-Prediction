@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORACOLO 2026 — Predizioni Mondiale</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div class="pitch-bg"><span class="floodlight fl-l"></span><span class="floodlight fl-r"></span><div class="stripes"></div></div>
+
+<nav class="nav">
+  <a class="brand" href="#/"><span class="brand-mark">⚽</span> ORACOLO<em>26</em></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/montecarlo" data-route="montecarlo">Monte Carlo</a>
+    <a href="#/partite" data-route="partite">Partite</a>
+    <a href="#/bracket" data-route="bracket">Tabellone</a>
+    <a href="#/live" data-route="live">Live</a>
+  </div>
+  <div class="nav-right">
+    <div class="lang-pick" id="langPick"><button data-l="it">IT</button><button data-l="en">EN</button></div>
+    <div class="api-status" id="apiStatus"><span class="dot"></span><span id="apiLabel">…</span></div>
+  </div>
+</nav>
+
+<main id="view"><div class="boot-load">Avvio dell'oracolo…</div></main>
+
+<footer class="foot">
+  <span>Dati <a href="https://github.com/martj42/international_results" target="_blank" rel="noopener">martj42/international_results</a> · 1872–2026</span>
+  <span>Ensemble · Dixon-Coles · XGBoost · MLP · Elo</span>
+</footer>
+
+<script src="app.js"></script>
+<script src="views.js"></script>
+</body>
+</html>

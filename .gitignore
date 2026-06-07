@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+.DS_Store
+results.csv
+training_dataset.csv
+*.pkl
+.env
+.claude
+goalscorers.csv
+shootouts.csv
